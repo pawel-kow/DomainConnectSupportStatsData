@@ -1,4 +1,4 @@
-{"generated_at": "2026-11-28T06:00:06Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-11-29T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "kelassekejap.com/website/metadata": {"title": "kelassekejap.com/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Kelas AI", "service_provider_id": "kelassekejap.com", "service_id": "website", "name": "Kelas AI Website", "version": 1, "description": "Connects your domain or subdomain to your published Kelas AI website by adding the ownership verification TXT record, IPv4 routing A record, and HTTPS certificate authorization CNAME record in one step.", "variable_description": "%verify_token%: unique ownership verification token issued by Kelas AI. %cert_host%: per-project Google Certificate Manager label suffix under _acme-challenge_. %cert_target%: unique Google Certificate Manager DNS authorization target under authorize.certificatemanager.goog.", "logo_url": "https://ai.kelassekejap.com/icon.png", "template_sha": "1d22d3f8066860f67e25e0a3a87aebc727cf5f9a", "created_at": "2026-11-26 16:34:59", "updated_at": "2026-11-26 16:34:59"}
 ], "footer": null},
@@ -88,6 +88,7 @@
 {"sweep_id": 65, "started_at": "2026-11-25 02:00:16", "completed_at": "2026-11-26 02:00:54", "supporting_providers": 0, "change": 0},
 {"sweep_id": 66, "started_at": "2026-11-26 02:00:16", "completed_at": "2026-11-27 05:29:06", "supporting_providers": 0, "change": 0},
 {"sweep_id": 67, "started_at": "2026-11-27 02:00:17", "completed_at": "2026-11-28 02:00:43", "supporting_providers": 12, "change": 12},
-{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": null, "supporting_providers": 13, "change": 1}
+{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "supporting_providers": 13, "change": 1},
+{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

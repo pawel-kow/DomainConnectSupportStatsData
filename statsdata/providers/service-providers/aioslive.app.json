@@ -1,16 +1,16 @@
-{"generated_at": "2026-11-28T06:00:06Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-11-29T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "aioslive.app", "name": "AIOS", "first_added_at": "2026-09-20 10:53:28", "last_updated_at": "2026-11-26 22:16:59"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 5, "supported_templates": 4, "supporting_dns_providers": 17, "reach_domains": 66035246, "reach_pct": 34.18712718613335}
+{"templates": 5, "supported_templates": 5, "supporting_dns_providers": 17, "reach_domains": 66035246, "reach_pct": 34.18712718613335}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
 {"name": "AIOS Sites", "service_id": "site", "version": 2, "added_at": "2026-09-20 10:53:28", "updated_at": "2026-11-08 12:57:26", "supporting_providers": 17, "reach_domains": 66035246, "reach_pct": 34.18712718613335},
 {"name": "AIOS Mail", "service_id": "mail", "version": 1, "added_at": "2026-11-14 13:09:56", "updated_at": "2026-11-14 13:09:56", "supporting_providers": 15, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
 {"name": "AIOS Mail DMARC", "service_id": "maildmarc", "version": 1, "added_at": "2026-11-14 13:09:56", "updated_at": "2026-11-14 13:09:56", "supporting_providers": 15, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
 {"name": "AIOS Mail receiving", "service_id": "mailreceive", "version": 1, "added_at": "2026-11-14 13:09:56", "updated_at": "2026-11-14 13:09:56", "supporting_providers": 15, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
-{"name": "AIOS Sites www and root", "service_id": "sitepair", "version": 1, "added_at": "2026-09-20 10:53:28", "updated_at": "2026-11-26 22:16:59", "supporting_providers": 0, "reach_domains": 0, "reach_pct": 0.0}
+{"name": "AIOS Sites www and root", "service_id": "sitepair", "version": 1, "added_at": "2026-09-20 10:53:28", "updated_at": "2026-11-26 22:16:59", "supporting_providers": 4, "reach_domains": 40154130, "reach_pct": 20.78820679124195}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "mail", "supporting_providers": 0},
@@ -231,8 +231,13 @@
 {"sweep_id": 67, "started_at": "2026-11-27 02:00:17", "completed_at": "2026-11-28 02:00:43", "service_id": "mail", "supporting_providers": 15},
 {"sweep_id": 67, "started_at": "2026-11-27 02:00:17", "completed_at": "2026-11-28 02:00:43", "service_id": "maildmarc", "supporting_providers": 15},
 {"sweep_id": 67, "started_at": "2026-11-27 02:00:17", "completed_at": "2026-11-28 02:00:43", "service_id": "mailreceive", "supporting_providers": 15},
-{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": null, "service_id": "mail", "supporting_providers": 15},
-{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": null, "service_id": "maildmarc", "supporting_providers": 15},
-{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": null, "service_id": "mailreceive", "supporting_providers": 15}
+{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "service_id": "mail", "supporting_providers": 15},
+{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "service_id": "maildmarc", "supporting_providers": 15},
+{"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "service_id": "mailreceive", "supporting_providers": 15},
+{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": null, "service_id": "mail", "supporting_providers": 15},
+{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": null, "service_id": "maildmarc", "supporting_providers": 15},
+{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": null, "service_id": "mailreceive", "supporting_providers": 15},
+{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": null, "service_id": "site", "supporting_providers": 17},
+{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": null, "service_id": "sitepair", "supporting_providers": 4}
 ], "footer": null}
 }}
