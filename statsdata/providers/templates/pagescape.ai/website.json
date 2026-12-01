@@ -1,4 +1,4 @@
-{"generated_at": "2026-11-30T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-01T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "pagescape.ai/website/metadata": {"title": "pagescape.ai/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Pagescape", "service_provider_id": "pagescape.ai", "service_id": "website", "name": "Pagescape Sites", "version": 1, "description": "Connects a domain to a website built with Pagescape Sites. One CNAME on the host (www or a subdomain) pointing at connect.pagescape.site, served through Cloudflare for SaaS, which issues the certificate. The bare domain is never changed, and nor are MX or other records.", "variable_description": null, "logo_url": "https://pagescape.ai/pagescape-mark.png", "template_sha": "3c10b54de789b03edca0eb5573c7eae758e77718", "created_at": "2026-11-27 16:20:35", "updated_at": "2026-11-27 16:20:35"}
 ], "footer": null},
@@ -88,7 +88,8 @@
 {"sweep_id": 66, "started_at": "2026-11-26 02:00:16", "completed_at": "2026-11-27 05:29:06", "supporting_providers": 0, "change": 0},
 {"sweep_id": 67, "started_at": "2026-11-27 02:00:17", "completed_at": "2026-11-28 02:00:43", "supporting_providers": 0, "change": 0},
 {"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "supporting_providers": 13, "change": 13},
-{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 1},
-{"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "supporting_providers": 14, "change": 1},
+{"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 14, "change": 0},
+{"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}
