@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-01T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-02T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "postrail.cloud/mail-routing/metadata": {"title": "postrail.cloud/mail-routing - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Postrail", "service_provider_id": "postrail.cloud", "service_id": "mail-routing", "name": "Postrail Inbound Mail Routing", "version": 1, "description": "Connects your domain to Postrail for ownership verification, inbound mail failover routing (MX), and outbound DKIM signing.", "variable_description": "%verifyToken%: ownership verification token (hex); %domainSlug%: DNS-safe domain label used under dkim.postrail.cloud", "logo_url": "https://app.postrail.cloud/brand/postrail-icon.svg", "template_sha": "a246a6508f06be08441ea42f4e16d4aecc1d046f", "created_at": "2026-11-30 18:43:39", "updated_at": "2026-11-30 18:43:39"}
 ], "footer": null},
@@ -94,6 +94,7 @@
 {"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "supporting_providers": 0, "change": 0},
 {"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "supporting_providers": 0, "change": 0},
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 0, "change": 0},
-{"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": null, "supporting_providers": 13, "change": 13}
+{"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 13, "change": 13},
+{"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

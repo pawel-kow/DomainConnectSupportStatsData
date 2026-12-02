@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-01T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-02T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "esys.email/mail/metadata": {"title": "esys.email/mail - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "esys.email", "service_provider_id": "esys.email", "service_id": "mail", "name": "esys.email Mail", "version": 1, "description": "Corporate email hosted by esys.email: MX, SPF, DKIM (Ed25519 and RSA), DMARC, IMAP/SMTP SRV and mail client autoconfiguration records.", "variable_description": "dkimselector/dkimkey: Ed25519 DKIM selector and public key; dkimselector2/dkimkey2: RSA DKIM selector and public key. Both pairs are generated per domain by the esys.email mail server and shown in the esys.email panel.", "logo_url": "https://esys.email/favicon.svg", "template_sha": "24a8bebd6fff840dedd12ae94761743821ec4a7e", "created_at": "2026-11-27 16:22:31", "updated_at": "2026-11-27 16:22:31"}
 ], "footer": null},
@@ -97,6 +97,7 @@
 {"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "supporting_providers": 12, "change": 12},
 {"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "supporting_providers": 13, "change": 1},
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 13, "change": 0},
-{"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 13, "change": 0},
+{"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

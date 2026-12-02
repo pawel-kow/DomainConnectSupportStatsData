@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-01T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-02T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "ivanshigo.com/email/metadata": {"title": "ivanshigo.com/email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Ivanshigo", "service_provider_id": "ivanshigo.com", "service_id": "email", "name": "Ivanshigo Send email sending", "version": 1, "description": "Lets Ivanshigo Send deliver email for this domain: a DKIM signing key, an SPF entry and a bounce-handling MX record on a dedicated send subdomain.", "variable_description": "dkimselector: DKIM selector label unique to this domain (e.g. ivs5ca9). dkimkey: base64 DKIM RSA public key.", "logo_url": "https://send.ivanshigo.com/logo.svg", "template_sha": "57389c6a8523a0b2f905bf677b8b8831997fb6e8", "created_at": "2026-11-26 16:35:58", "updated_at": "2026-11-26 16:35:58"}
 ], "footer": null},
@@ -93,6 +93,7 @@
 {"sweep_id": 68, "started_at": "2026-11-28 02:00:10", "completed_at": "2026-11-28 15:29:27", "supporting_providers": 14, "change": 2},
 {"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "supporting_providers": 15, "change": 1},
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 15, "change": 0},
-{"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 15, "change": 0},
+{"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}
