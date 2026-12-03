@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-02T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-03T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "kedalen.dev/website/metadata": {"title": "kedalen.dev/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Kedalen", "service_provider_id": "kedalen.dev", "service_id": "website", "name": "Kedalen website", "version": 1, "description": "Connect a chosen subdomain to its Kedalen website and prove control of that hostname.", "variable_description": "%site%: the site's assigned Kedalen hostname label; %verification%: the hostname's control token", "logo_url": null, "template_sha": "cd1bad4d7f9c58341dfb096820e0514caada7e5f", "created_at": "2026-11-24 17:11:13", "updated_at": "2026-11-24 17:11:13"}
 ], "footer": null},
@@ -93,6 +93,7 @@
 {"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "supporting_providers": 15, "change": 1},
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 15, "change": 0},
 {"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 15, "change": 0},
-{"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 15, "change": 0},
+{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}
