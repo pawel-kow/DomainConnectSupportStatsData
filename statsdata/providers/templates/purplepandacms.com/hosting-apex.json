@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-03T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-04T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "purplepandacms.com/hosting-apex/metadata": {"title": "purplepandacms.com/hosting-apex - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "PurplePanda", "service_provider_id": "purplepandacms.com", "service_id": "hosting-apex", "name": "PurplePanda website (apex domain)", "version": 1, "description": "Points an apex domain at a website hosted on PurplePanda, with a flattened CNAME.", "variable_description": "siteid: the PurplePanda site id; the record points at <siteid>.hosting.purplepandacms.com", "logo_url": "https://purplepandacms.com/image/dec829bb-8674-4005-9097-dcb114747f31", "template_sha": "ef6e64a1da2a3db828e0de53e1f3bc9bf4d0cdb8", "created_at": "2026-11-26 22:21:32", "updated_at": "2026-11-26 22:21:32"}
 ], "footer": null},
@@ -89,6 +89,7 @@
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 11, "change": 0},
 {"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 11, "change": 0},
 {"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 11, "change": 0},
-{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": null, "supporting_providers": 11, "change": 0}
+{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 11, "change": 0},
+{"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": null, "supporting_providers": 11, "change": 0}
 ], "footer": null}
 }}

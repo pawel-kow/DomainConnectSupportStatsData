@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-03T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-04T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "one4oll.com/website-subdomain/metadata": {"title": "one4oll.com/website-subdomain - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "One4Oll", "service_provider_id": "one4oll.com", "service_id": "website-subdomain", "name": "Creator website", "version": 1, "description": "Points a subdomain a creator chose (applied with host, e.g. art.example.com) at their One4Oll site, hosted on Vercel.", "variable_description": null, "logo_url": "https://one4oll.com/brand/one4oll-icon.png", "template_sha": "3029353ca801fb4713ab1ffb84b5d56aabbd0abf", "created_at": "2026-11-25 16:56:57", "updated_at": "2026-11-25 16:56:57"}
 ], "footer": null},
@@ -92,6 +92,7 @@
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 14, "change": 0},
 {"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 14, "change": 0},
 {"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 14, "change": 0},
-{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 14, "change": 0},
+{"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-03T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-04T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "kario-app.com/newsletter/metadata": {"title": "kario-app.com/newsletter - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Kario", "service_provider_id": "kario-app.com", "service_id": "newsletter", "name": "Kario newsletter sending domain", "version": 1, "description": "Lets Kario send a business's newsletters from its own domain or subdomain through Resend: DKIM key, the send subdomain with its bounce MX and SPF, Resend's rsend CNAME, and the links CNAME used to measure opens and clicks.", "variable_description": "dkimkey: DKIM public key Resend issued for this domain (base64, the part after p=). region: AWS region of Resend's return-path host (us-east-1, eu-west-1, sa-east-1, ap-northeast-1). tracking: label of Resend's tracking host (links1, links2...).", "logo_url": "https://kario-app.com/pwa-512x512.png", "template_sha": "daf91507d532b50e94e2a31fcf0cd4a6504a9c8f", "created_at": "2026-11-29 15:17:33", "updated_at": "2026-11-29 15:17:33"}
 ], "footer": null},
@@ -95,6 +95,7 @@
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 13, "change": 13},
 {"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 13, "change": 0},
 {"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 13, "change": 0},
-{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 13, "change": 0},
+{"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

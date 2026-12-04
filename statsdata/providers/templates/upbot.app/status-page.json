@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-03T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-04T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "upbot.app/status-page/metadata": {"title": "upbot.app/status-page - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Upbot", "service_provider_id": "upbot.app", "service_id": "status-page", "name": "Upbot status page", "version": 1, "description": "Points your domain or subdomain to your Upbot status page", "variable_description": null, "logo_url": "https://upbot.app/images/logo-square.png", "template_sha": "2a0134e84f327d785fa8d6f16759eb7c316baf15", "created_at": "2026-11-29 15:16:45", "updated_at": "2026-11-29 15:16:45"}
 ], "footer": null},
@@ -92,6 +92,7 @@
 {"sweep_id": 70, "started_at": "2026-11-30 02:00:16", "completed_at": "2026-12-01 00:52:36", "supporting_providers": 0, "change": 0},
 {"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 13, "change": 13},
 {"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 14, "change": 1},
-{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 14, "change": 0},
+{"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}
