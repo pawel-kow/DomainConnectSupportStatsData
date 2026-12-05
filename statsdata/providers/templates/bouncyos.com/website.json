@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-04T06:00:03Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-05T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "bouncyos.com/website/metadata": {"title": "bouncyos.com/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "BouncyOS", "service_provider_id": "bouncyos.com", "service_id": "website", "name": "BouncyOS website", "version": 1, "description": "Points a subdomain (like www) at a bounce house and party rental website hosted on BouncyOS, and adds the records that prove ownership and allow a free SSL certificate.", "variable_description": "target: the hostname the website is served from; token: the BouncyOS ownership code; railway: the SSL verification code from the hosting provider", "logo_url": "https://bouncyos.com/favicon.svg", "template_sha": "a1daf50e8e8e840791482f5b473e700c71f0bd37", "created_at": "2026-12-03 06:34:15", "updated_at": "2026-12-03 06:34:15"}
 ], "footer": null},
@@ -94,6 +94,7 @@
 {"sweep_id": 71, "started_at": "2026-12-01 02:00:16", "completed_at": "2026-12-01 07:46:57", "supporting_providers": 0, "change": 0},
 {"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 0, "change": 0},
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 0, "change": 0},
-{"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 13}
+{"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 13, "change": 13},
+{"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}
