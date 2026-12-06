@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-05T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-06T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "inbox4u.biz/mail-sending/metadata": {"title": "inbox4u.biz/mail-sending - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "inbox4u", "service_provider_id": "inbox4u.biz", "service_id": "mail-sending", "name": "inbox4u business email (sending)", "version": 1, "description": "Authorizes inbox4u to send email on behalf of the domain: DKIM signature, a bounce subdomain with SPF.", "variable_description": "dkimkey: the DKIM public key (base64, without the 'p=' prefix) for the domain; region: the sending region, e.g. ap-northeast-1", "logo_url": "https://inbox4u.biz/icon.svg", "template_sha": "0de80114d8051e3188f140f07141c4ff0044ae4e", "created_at": "2026-11-24 17:11:23", "updated_at": "2026-11-24 17:11:23"}
 ], "footer": null},
@@ -96,6 +96,7 @@
 {"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 14, "change": 0},
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 14, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 14, "change": 0},
-{"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 14, "change": 0},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

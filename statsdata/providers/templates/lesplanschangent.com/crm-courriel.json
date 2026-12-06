@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-05T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-06T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "lesplanschangent.com/crm-courriel/metadata": {"title": "lesplanschangent.com/crm-courriel - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Les Plans Changent", "service_provider_id": "lesplanschangent.com", "service_id": "crm-courriel", "name": "Courriels depuis le domaine du client (Chantier Pro CRM, Resend)", "version": 1, "description": "Authorizes email sending from a subdomain of the customer's domain (e.g. mail.example.com): DKIM, SPF, bounce handling and DMARC.", "variable_description": "dkimkey: DKIM public key (base64, without the p= prefix) issued by Resend for the domain; region: Amazon SES region of the bounce MX (e.g. us-east-1).", "logo_url": "https://crm-staging.lesplanschangent.com/statique/logo-lpc.svg", "template_sha": "2a8be6f27d6dab58a4f966ed370566f7171b319a", "created_at": "2026-11-26 22:21:44", "updated_at": "2026-11-26 22:21:44"}
 ], "footer": null},
@@ -99,6 +99,7 @@
 {"sweep_id": 72, "started_at": "2026-12-02 02:00:13", "completed_at": "2026-12-02 13:10:30", "supporting_providers": 15, "change": 0},
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 15, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 15, "change": 0},
-{"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 15, "change": 0},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}
