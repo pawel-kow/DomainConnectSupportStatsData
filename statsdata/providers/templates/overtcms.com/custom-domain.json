@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-06T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "overtcms.com/custom-domain/metadata": {"title": "overtcms.com/custom-domain - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "OvertCMS Cloud", "service_provider_id": "overtcms.com", "service_id": "custom-domain", "name": "OvertCMS Cloud Custom Domain", "version": 1, "description": "Connects a custom subdomain to an OvertCMS Cloud project with ownership verification and automatic HTTPS.", "variable_description": "%token%: unique hex domain ownership verification token", "logo_url": "https://overtcms.com/icon.svg", "template_sha": "30d46e28c77d7a1d67d960a0633dfb93385ae7b1", "created_at": "2026-11-28 15:13:50", "updated_at": "2026-11-28 15:13:50"}
 ], "footer": null},
@@ -96,6 +96,7 @@
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 14, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 14, "change": 0},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 14, "change": 0},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

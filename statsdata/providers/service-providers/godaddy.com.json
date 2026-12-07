@@ -1,26 +1,26 @@
-{"generated_at": "2026-12-06T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "godaddy.com", "name": "GoDaddy", "first_added_at": "2019-07-09 22:12:38", "last_updated_at": "2026-07-06 15:09:44"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 15, "supported_templates": 15, "supporting_dns_providers": 423, "reach_domains": 66320258, "reach_pct": 34.33468083488593}
+{"templates": 15, "supported_templates": 15, "supporting_dns_providers": 422, "reach_domains": 66320174, "reach_pct": 34.33463734722052}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
 {"name": "Airo App Builder", "service_id": "aab", "version": 2, "added_at": "2019-07-23 16:31:51", "updated_at": "2026-07-06 15:09:44", "supporting_providers": 17, "reach_domains": 66035123, "reach_pct": 34.18706350776614},
 {"name": "Airo App Builder Subdomain", "service_id": "aab_subdomain", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2026-06-25 15:40:07", "supporting_providers": 17, "reach_domains": 66035123, "reach_pct": 34.18706350776614},
-{"name": "Professional Mail", "service_id": "professional_mail", "version": 3, "added_at": "2021-05-13 04:36:07", "updated_at": "2024-11-08 17:02:28", "supporting_providers": 417, "reach_domains": 40823163, "reach_pct": 21.13457206809305},
-{"name": "cPanel", "service_id": "cpanel", "version": 1, "added_at": "2019-07-09 22:12:38", "updated_at": "2020-04-15 22:29:20", "supporting_providers": 418, "reach_domains": 40713077, "reach_pct": 21.07757941172568},
-{"name": "cPanel Subdomain", "service_id": "cpanel_subdomain", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2020-04-15 22:30:37", "supporting_providers": 418, "reach_domains": 40713077, "reach_pct": 21.07757941172568},
-{"name": "Website Builder", "service_id": "wsb", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2020-06-11 23:07:26", "supporting_providers": 417, "reach_domains": 40562801, "reach_pct": 20.999779978298516},
-{"name": "Managed WordPress", "service_id": "managed-wordpress", "version": 2, "added_at": "2019-07-23 16:31:51", "updated_at": "2024-06-13 14:29:50", "supporting_providers": 416, "reach_domains": 40562742, "reach_pct": 20.999749433390665},
+{"name": "Professional Mail", "service_id": "professional_mail", "version": 3, "added_at": "2021-05-13 04:36:07", "updated_at": "2024-11-08 17:02:28", "supporting_providers": 416, "reach_domains": 40823079, "reach_pct": 21.134528580427634},
+{"name": "cPanel Subdomain", "service_id": "cpanel_subdomain", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2020-04-15 22:30:37", "supporting_providers": 418, "reach_domains": 40713052, "reach_pct": 21.077566468968115},
+{"name": "cPanel", "service_id": "cpanel", "version": 1, "added_at": "2019-07-09 22:12:38", "updated_at": "2020-04-15 22:29:20", "supporting_providers": 417, "reach_domains": 40712993, "reach_pct": 21.077535924060264},
+{"name": "Managed WordPress", "service_id": "managed-wordpress", "version": 2, "added_at": "2019-07-23 16:31:51", "updated_at": "2024-06-13 14:29:50", "supporting_providers": 415, "reach_domains": 40562658, "reach_pct": 20.99970594572525},
+{"name": "Website Builder", "service_id": "wsb", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2020-06-11 23:07:26", "supporting_providers": 415, "reach_domains": 40562658, "reach_pct": 20.99970594572525},
 {"name": "Web Application Firewall", "service_id": "waf", "version": 2, "added_at": "2021-09-27 21:29:26", "updated_at": "2021-10-04 21:54:01", "supporting_providers": 17, "reach_domains": 40547726, "reach_pct": 20.99197549548746},
 {"name": "Agent Name Service Registration", "service_id": "ans-registration", "version": 2, "added_at": "2026-05-22 19:16:30", "updated_at": "2026-05-22 20:05:58", "supporting_providers": 15, "reach_domains": 40538429, "reach_pct": 20.98716234280458},
 {"name": "Pay Links", "service_id": "paylinks", "version": 1, "added_at": "2022-01-25 20:58:13", "updated_at": "2022-01-31 21:05:01", "supporting_providers": 14, "reach_domains": 40537383, "reach_pct": 20.986620817828104},
 {"name": "Website Builder", "service_id": "dpsAws", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2022-04-08 18:42:46", "supporting_providers": 15, "reach_domains": 40528814, "reach_pct": 20.982184558245486},
-{"name": "cPanel FlockMail", "service_id": "cpanel_flockmail", "version": 1, "added_at": "2020-03-04 22:55:27", "updated_at": "2020-04-15 22:30:09", "supporting_providers": 416, "reach_domains": 559318, "reach_pct": 0.2895646910059778},
-{"name": "cPanel Titan Mail", "service_id": "cpanel_titanemail", "version": 1, "added_at": "2020-03-04 22:55:27", "updated_at": "2020-05-27 01:39:14", "supporting_providers": 416, "reach_domains": 559318, "reach_pct": 0.2895646910059778},
-{"name": "plesk", "service_id": "plesk", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2020-04-15 22:32:04", "supporting_providers": 416, "reach_domains": 559282, "reach_pct": 0.28954605343508577},
-{"name": "cPanel E-mail", "service_id": "cpanel_email", "version": 1, "added_at": "2020-03-04 22:55:27", "updated_at": "2020-04-15 22:29:44", "supporting_providers": 414, "reach_domains": 559074, "reach_pct": 0.28943836969215375}
+{"name": "cPanel FlockMail", "service_id": "cpanel_flockmail", "version": 1, "added_at": "2020-03-04 22:55:27", "updated_at": "2020-04-15 22:30:09", "supporting_providers": 415, "reach_domains": 559234, "reach_pct": 0.289521203340563},
+{"name": "cPanel Titan Mail", "service_id": "cpanel_titanemail", "version": 1, "added_at": "2020-03-04 22:55:27", "updated_at": "2020-05-27 01:39:14", "supporting_providers": 415, "reach_domains": 559234, "reach_pct": 0.289521203340563},
+{"name": "plesk", "service_id": "plesk", "version": 1, "added_at": "2019-07-23 16:31:51", "updated_at": "2020-04-15 22:32:04", "supporting_providers": 415, "reach_domains": 559198, "reach_pct": 0.2895025657696709},
+{"name": "cPanel E-mail", "service_id": "cpanel_email", "version": 1, "added_at": "2020-03-04 22:55:27", "updated_at": "2020-04-15 22:29:44", "supporting_providers": 414, "reach_domains": 559049, "reach_pct": 0.28942542693458984}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "aab", "supporting_providers": 13},
@@ -251,17 +251,17 @@
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "aab", "supporting_providers": 17},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "aab_subdomain", "supporting_providers": 17},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "ans-registration", "supporting_providers": 15},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel", "supporting_providers": 418},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel", "supporting_providers": 417},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel_email", "supporting_providers": 414},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel_flockmail", "supporting_providers": 416},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel_flockmail", "supporting_providers": 415},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel_subdomain", "supporting_providers": 418},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel_titanemail", "supporting_providers": 416},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "cpanel_titanemail", "supporting_providers": 415},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "dpsAws", "supporting_providers": 15},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "managed-wordpress", "supporting_providers": 416},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "managed-wordpress", "supporting_providers": 415},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "paylinks", "supporting_providers": 14},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "plesk", "supporting_providers": 416},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "professional_mail", "supporting_providers": 417},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "plesk", "supporting_providers": 415},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "professional_mail", "supporting_providers": 416},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "waf", "supporting_providers": 17},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "wsb", "supporting_providers": 417}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "wsb", "supporting_providers": 415}
 ], "footer": null}
 }}

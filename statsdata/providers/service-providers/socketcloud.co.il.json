@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-06T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "socketcloud.co.il", "name": "Socket Cloud", "first_added_at": "2026-11-26 21:25:23", "last_updated_at": "2026-12-02 01:37:17"}
 ], "footer": null},
@@ -9,7 +9,7 @@
 {"name": "Socket Cloud site mail", "service_id": "mail", "version": 1, "added_at": "2026-11-26 21:25:23", "updated_at": "2026-11-26 21:25:23", "supporting_providers": 15, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
 {"name": "Socket Cloud web hosting (subdomain)", "service_id": "subdomain", "version": 2, "added_at": "2026-11-26 21:25:23", "updated_at": "2026-12-02 01:37:17", "supporting_providers": 15, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
 {"name": "Socket Cloud web hosting", "service_id": "website", "version": 2, "added_at": "2026-11-26 21:25:23", "updated_at": "2026-12-02 01:37:17", "supporting_providers": 15, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
-{"name": "Socket Cloud web hosting (domain verification)", "service_id": "verify", "version": 1, "added_at": "2026-11-26 21:25:23", "updated_at": "2026-12-02 01:37:17", "supporting_providers": 13, "reach_domains": 40241161, "reach_pct": 20.83326363658385}
+{"name": "Socket Cloud web hosting (domain verification)", "service_id": "verify", "version": 1, "added_at": "2026-11-26 21:25:23", "updated_at": "2026-12-02 01:37:17", "supporting_providers": 14, "reach_domains": 40538400, "reach_pct": 20.987147329205804}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "mail", "supporting_providers": 0},
@@ -295,6 +295,10 @@
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "mail", "supporting_providers": 15},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "subdomain", "supporting_providers": 15},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "verify", "supporting_providers": 13},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "website", "supporting_providers": 15}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "website", "supporting_providers": 15},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "service_id": "mail", "supporting_providers": 15},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "service_id": "subdomain", "supporting_providers": 15},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "service_id": "verify", "supporting_providers": 14},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "service_id": "website", "supporting_providers": 15}
 ], "footer": null}
 }}
