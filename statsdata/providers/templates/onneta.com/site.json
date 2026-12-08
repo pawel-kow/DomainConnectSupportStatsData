@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "onneta.com/site/metadata": {"title": "onneta.com/site - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Onneta", "service_provider_id": "onneta.com", "service_id": "site", "name": "Onneta site", "version": 1, "description": "Points a domain at a site built and hosted on Onneta. Only the groups the site needs are applied.", "variable_description": "ip/wildip/ip6: the site's server address; wwwtarget: the site's oni.build name; acme: the certificate check name; verify: the ownership token", "logo_url": "https://onneta.com/brand/icon-512.png", "template_sha": "685cc2b7e291669724d597889efbe98127eb1ec2", "created_at": "2026-12-04 14:29:50", "updated_at": "2026-12-04 14:29:50"}
 ], "footer": null},
@@ -100,7 +100,8 @@
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 0, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 0, "change": 0},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 13, "change": 13},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0},
-{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 1}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 13, "change": 0},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 1},
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "clario-mail.com/mail/metadata": {"title": "clario-mail.com/mail - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Clario", "service_provider_id": "clario-mail.com", "service_id": "mail", "name": "Mail", "version": 1, "description": "Configure inbound MX, Amazon SES DKIM, SPF and a starter DMARC policy so Clario can send and receive email on this domain.", "variable_description": null, "logo_url": "https://clario-mail.com/images/clario-logo.png", "template_sha": "e5a55db3abc0eac51b5fc47828dc01515a6dc7de", "created_at": "2026-10-06 12:59:18", "updated_at": "2026-12-05 15:22:47"}
 ], "footer": null},
@@ -61,6 +61,6 @@
 {"sweep_id": 56, "started_at": "2026-11-16 13:48:52", "completed_at": "2026-11-19 18:47:13", "supporting_providers": 0, "change": 0},
 {"sweep_id": 62, "started_at": "2026-11-22 02:00:13", "completed_at": "2026-11-23 09:30:33", "supporting_providers": 0, "change": 0},
 {"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "supporting_providers": 0, "change": 0},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 12, "change": 12}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 12, "change": 12}
 ], "footer": null}
 }}

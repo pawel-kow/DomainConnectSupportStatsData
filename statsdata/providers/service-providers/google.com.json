@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "google.com", "name": "Google", "first_added_at": "2017-10-10 23:58:52", "last_updated_at": "2021-01-08 20:39:25"}
 ], "footer": null},
@@ -40,7 +40,7 @@
 {"sweep_id": 62, "started_at": "2026-11-22 02:00:13", "completed_at": "2026-11-23 09:30:33", "service_id": "gmail-setup", "supporting_providers": 422},
 {"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "service_id": "domain-verification", "supporting_providers": 423},
 {"sweep_id": 69, "started_at": "2026-11-29 02:00:13", "completed_at": "2026-11-30 09:08:43", "service_id": "gmail-setup", "supporting_providers": 423},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "domain-verification", "supporting_providers": 423},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "gmail-setup", "supporting_providers": 422}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "service_id": "domain-verification", "supporting_providers": 423},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "service_id": "gmail-setup", "supporting_providers": 422}
 ], "footer": null}
 }}

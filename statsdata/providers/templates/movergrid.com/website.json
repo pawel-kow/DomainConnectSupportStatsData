@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "movergrid.com/website/metadata": {"title": "movergrid.com/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "MoverGrid", "service_provider_id": "movergrid.com", "service_id": "website", "name": "Website hosting", "version": 1, "description": "Points the domain apex and www at the MoverGrid website host. Only A records on @ and www change. Nameservers, MX and other email records are not touched.", "variable_description": "%ip%: IPv4 address of the MoverGrid web server that hosts the site.", "logo_url": "https://movergrid.com/wp-content/themes/listinghive-child/crm/assets/favicon/apple-touch-icon.png", "template_sha": "34b6f77ba5940b4c32d5145009b6b3b044cb00e9", "created_at": "2026-11-28 15:14:38", "updated_at": "2026-11-28 15:14:38"}
 ], "footer": null},
@@ -97,7 +97,8 @@
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 15, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 15, "change": 0},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 15, "change": 0},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0},
-{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 15, "change": 0},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 15, "change": 0},
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

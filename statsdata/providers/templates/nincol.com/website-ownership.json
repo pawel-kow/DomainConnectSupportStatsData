@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "nincol.com/website-ownership/metadata": {"title": "nincol.com/website-ownership - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Nincol", "service_provider_id": "nincol.com", "service_id": "website-ownership", "name": "Website ownership check", "version": 1, "description": "Adds the TXT record that proves you control a website before Nincol monitors or tests it.", "variable_description": "token: the verification code shown on the Nincol setup page", "logo_url": "https://nincol.com/logo-mark-512.png", "template_sha": "8de0d169438ce2fb174745e53000527717b099a1", "created_at": "2026-11-30 18:43:28", "updated_at": "2026-11-30 18:43:28"}
 ], "footer": null},
@@ -96,7 +96,8 @@
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 14, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 14, "change": 0},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 14, "change": 0},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0},
-{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "supporting_providers": 15, "change": 1}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 14, "change": 0},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 15, "change": 1},
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

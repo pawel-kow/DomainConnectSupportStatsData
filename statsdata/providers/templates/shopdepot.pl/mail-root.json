@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "shopdepot.pl/mail-root/metadata": {"title": "shopdepot.pl/mail-root - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "ShopDepot", "service_provider_id": "shopdepot.pl", "service_id": "mail-root", "name": "ShopDepot store e-mails (main domain)", "version": 1, "description": "Lets a store send e-mails from its own main domain through ShopDepot (Mailgun EU): adds Mailgun to the existing SPF record, DKIM (Mailgun Automatic Sender Security) and the tracking CNAME. MX records are not changed - the store's mailbox stays where it is.", "variable_description": "%dkimid%: Mailgun DKIM key id of the domain, e.g. 7294a5.dkim5 in pdk1._domainkey.7294a5.dkim5.eu.mgsend.org", "logo_url": "https://shopdepot.pl/brand/favicon.svg", "template_sha": "b932587fb3130ef32a73c2dcfe21651e181c2213", "created_at": "2026-12-03 06:35:37", "updated_at": "2026-12-03 06:35:37"}
 ], "footer": null},
@@ -98,7 +98,8 @@
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 0, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 13, "change": 13},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 13, "change": 0},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0},
-{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 1}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 13, "change": 0},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 1},
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

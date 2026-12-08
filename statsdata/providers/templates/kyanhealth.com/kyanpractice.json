@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "kyanhealth.com/kyanpractice/metadata": {"title": "kyanhealth.com/kyanpractice - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Kyan Health", "service_provider_id": "kyanhealth.com", "service_id": "kyanpractice", "name": "Kyan Practice website", "version": 1, "description": "Connects a domain to a Kyan Practice website (served by Firebase Hosting): the domain and its www name point to the website, and a TXT record shows that the domain belongs to the practice.", "variable_description": "ip: the Firebase Hosting address the domain points to; hostingsite: the Firebase Hosting site id (hosting-site=<id>); verifytoken: the practice's ownership token (kyan-practice-verify=<token>)", "logo_url": "https://framerusercontent.com/images/WIibGNComzQuFfM375m7BRA1aA.png", "template_sha": "b84df26becd3f8e8e289a7ae001cb480d1c6d487", "created_at": "2026-11-30 18:42:04", "updated_at": "2026-11-30 18:42:04"}
 ], "footer": null},
@@ -99,7 +99,8 @@
 {"sweep_id": 73, "started_at": "2026-12-03 02:00:14", "completed_at": "2026-12-04 04:48:20", "supporting_providers": 13, "change": 0},
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "supporting_providers": 13, "change": 0},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 13, "change": 0},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0},
-{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 1}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 13, "change": 0},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 1},
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

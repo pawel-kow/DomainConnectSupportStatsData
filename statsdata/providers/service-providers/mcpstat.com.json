@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "mcpstat.com", "name": "MCPStat", "first_added_at": "2026-12-05 15:22:05", "last_updated_at": "2026-12-05 15:22:05"}
 ], "footer": null},
@@ -7,7 +7,7 @@
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
 {"name": "MCP proxy routing", "service_id": "mcp-proxy-route", "version": 2, "added_at": "2026-12-05 15:22:05", "updated_at": "2026-12-05 15:22:05", "supporting_providers": 14, "reach_domains": 40538400, "reach_pct": 20.987147329205804},
-{"name": "MCP proxy domain verification", "service_id": "mcp-proxy-verification", "version": 2, "added_at": "2026-12-05 15:22:05", "updated_at": "2026-12-05 15:22:05", "supporting_providers": 13, "reach_domains": 40538008, "reach_pct": 20.986944386767203}
+{"name": "MCP proxy domain verification", "service_id": "mcp-proxy-verification", "version": 2, "added_at": "2026-12-05 15:22:05", "updated_at": "2026-12-05 15:22:05", "supporting_providers": 14, "reach_domains": 40538400, "reach_pct": 20.987147329205804}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "mcp-proxy-route", "supporting_providers": 0},
@@ -150,9 +150,11 @@
 {"sweep_id": 74, "started_at": "2026-12-04 02:00:13", "completed_at": "2026-12-04 08:50:33", "service_id": "mcp-proxy-verification", "supporting_providers": 0},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "service_id": "mcp-proxy-route", "supporting_providers": 0},
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "service_id": "mcp-proxy-verification", "supporting_providers": 0},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "mcp-proxy-route", "supporting_providers": 8},
-{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": null, "service_id": "mcp-proxy-verification", "supporting_providers": 7},
-{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "service_id": "mcp-proxy-route", "supporting_providers": 14},
-{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": null, "service_id": "mcp-proxy-verification", "supporting_providers": 13}
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "service_id": "mcp-proxy-route", "supporting_providers": 8},
+{"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "service_id": "mcp-proxy-verification", "supporting_providers": 7},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "service_id": "mcp-proxy-route", "supporting_providers": 14},
+{"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "service_id": "mcp-proxy-verification", "supporting_providers": 14},
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "service_id": "mcp-proxy-route", "supporting_providers": 14},
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "service_id": "mcp-proxy-verification", "supporting_providers": 14}
 ], "footer": null}
 }}
