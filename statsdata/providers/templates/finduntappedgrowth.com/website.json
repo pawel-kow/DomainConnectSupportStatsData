@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-09T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "finduntappedgrowth.com/website/metadata": {"title": "finduntappedgrowth.com/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Find Untapped Growth", "service_provider_id": "finduntappedgrowth.com", "service_id": "website", "name": "Website", "version": 1, "description": "Points www at the website Find Untapped Growth builds for the domain owner. Email and all other records are left alone.", "variable_description": null, "logo_url": "https://finduntappedgrowth.com/favicon.svg", "template_sha": "468a65ac013223bf7e1f6679837a1ef3c654c482", "created_at": "2026-12-04 14:30:44", "updated_at": "2026-12-04 14:30:44"}
 ], "footer": null},
@@ -98,6 +98,7 @@
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 13, "change": 13},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 13, "change": 0},
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 1},
-{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 1}
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 15, "change": 1},
+{"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

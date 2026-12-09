@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-09T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "salesio.app/site/metadata": {"title": "salesio.app/site - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Salesio", "service_provider_id": "salesio.app", "service_id": "site", "name": "Salesio Website", "version": 1, "description": "Connects your domain to your Salesio website, with and without www. Points the domain and www at Salesio and adds the one-time record that confirms the domain is yours. Email records are not touched.", "variable_description": "%ip%: IPv4 address of the Salesio edge that serves the domain. %verification%: the ownership value issued for this domain when it is added to Salesio (Cloudflare custom-hostname pre-validation); a UUID prescribed in full, at a fixed underscore host, so it cannot carry a prefix.", "logo_url": "https://www.salesio.app/logo.png", "template_sha": "6ef9bcda1bb082a84d1a7400c4da4012d56aa454", "created_at": "2026-12-04 14:29:55", "updated_at": "2026-12-04 14:29:55"}
 ], "footer": null},
@@ -99,6 +99,7 @@
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 0, "change": 0},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 9, "change": 9},
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 5},
-{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 14, "change": 0},
+{"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

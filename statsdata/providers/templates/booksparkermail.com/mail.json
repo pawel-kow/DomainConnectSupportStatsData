@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-09T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "booksparkermail.com/mail/metadata": {"title": "booksparkermail.com/mail - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "BookSparker Mail", "service_provider_id": "booksparkermail.com", "service_id": "mail", "name": "BookSparker Mail", "version": 2, "description": "Lets BookSparker Mail send email from this domain through Amazon SES: DKIM signing, a MAIL FROM subdomain for bounces, a starting DMARC policy, and the host for the links in the emails.", "variable_description": "dkim1, dkim2, dkim3: the DKIM tokens Amazon SES gave the domain. dkimzone: dkim, or dkim.<region> where SES signs in a region of its own.", "logo_url": null, "template_sha": "12277c8a5aeec79a54f61b38f2b9743bf5f93ea8", "created_at": "2026-12-04 14:30:55", "updated_at": "2026-12-06 15:24:38"}
 ], "footer": null},
@@ -103,6 +103,7 @@
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 12, "change": 12},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 13, "change": 1},
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 1},
-{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 1}
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 15, "change": 1},
+{"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

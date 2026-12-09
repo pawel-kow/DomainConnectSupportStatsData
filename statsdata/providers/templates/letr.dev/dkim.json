@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-09T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "letr.dev/dkim/metadata": {"title": "letr.dev/dkim - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "letr.dev", "service_provider_id": "letr.dev", "service_id": "dkim", "name": "DKIM for your own letr.dev account", "version": 1, "description": "Publishes the DKIM key a letr.dev account signs the domain's email with, at the selector letr.dev gives the domain.", "variable_description": "%dkimSelector%: the domain's own DKIM selector, e.g. letr-k3x9q2m7; %dkimKey%: the domain's DKIM public key, base64", "logo_url": "https://letr.dev/favicon.svg", "template_sha": "1434b4b0c76b787e2f5e6c746acfa1ef28643391", "created_at": "2026-11-27 16:21:46", "updated_at": "2026-11-27 16:21:46"}
 ], "footer": null},
@@ -97,6 +97,7 @@
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 14, "change": 0},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 14, "change": 0},
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 0},
-{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 14, "change": 0},
+{"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

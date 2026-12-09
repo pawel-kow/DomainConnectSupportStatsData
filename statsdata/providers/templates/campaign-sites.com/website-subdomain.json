@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-09T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "campaign-sites.com/website-subdomain/metadata": {"title": "campaign-sites.com/website-subdomain - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "CampaignSites", "service_provider_id": "campaign-sites.com", "service_id": "website-subdomain", "name": "Campaign website on a subdomain", "version": 1, "description": "Points a subdomain (for example vote.example.com) at a campaign website hosted by CampaignSites on Vercel. Never changes mail records.", "variable_description": "target: the Vercel project's recommended CNAME target", "logo_url": "https://campaign-sites.com/icon-512.svg", "template_sha": "6a4f8df3616f23f660c0aaeb81378c695adbbf12", "created_at": "2026-12-05 15:21:22", "updated_at": "2026-12-05 15:21:22"}
 ], "footer": null},
@@ -97,6 +97,7 @@
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 0, "change": 0},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 7, "change": 7},
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 7},
-{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 14, "change": 0},
+{"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

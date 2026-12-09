@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-08T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-09T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "plumahq.com/email/metadata": {"title": "plumahq.com/email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Pluma", "service_provider_id": "plumahq.com", "service_id": "email", "name": "Email (sending and receiving)", "version": 2, "description": "Verifies a domain to send email with Pluma (DKIM, SPF and, when the domain has no policy yet, DMARC) and, optionally, to receive email at it.", "variable_description": "dkim1, dkim2, dkim3: the domain's Amazon SES Easy DKIM tokens (group sesdkim). dkimselector, dkimkey: the selector and base64 public key of a DKIM key Pluma made for the domain (group ownkey). region: the AWS region that sends and receives for the account, such as us-east-1.", "logo_url": "https://plumahq.com/icon.svg", "template_sha": "ac1ec37230763e0d66cf4b5fcf82a3b23973dc61", "created_at": "2026-12-02 01:37:29", "updated_at": "2026-12-03 06:33:42"}
 ], "footer": null},
@@ -105,6 +105,7 @@
 {"sweep_id": 75, "started_at": "2026-12-05 02:00:14", "completed_at": "2026-12-06 02:03:27", "supporting_providers": 14, "change": 0},
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 14, "change": 0},
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 15, "change": 1},
-{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 15, "change": 0},
+{"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}
