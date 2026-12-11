@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-10T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "fortwatch.ai/ownership/metadata": {"title": "fortwatch.ai/ownership - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "FortWatch", "service_provider_id": "fortwatch.ai", "service_id": "ownership", "name": "Domain ownership check", "version": 1, "description": "Adds the TXT record that proves to FortWatch you own the domain, so FortWatch can run its full security scan of it.", "variable_description": "token: the FortWatch ownership token of the domain or subdomain", "logo_url": "https://fortwatch.ai/images/logo/fortwatch-icon.svg", "template_sha": "c22f8a02afddbcd550e6b080211b398c78b61c7d", "created_at": "2026-12-08 17:53:00", "updated_at": "2026-12-08 17:53:00"}
 ], "footer": null},
@@ -97,6 +97,7 @@
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 0, "change": 0},
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 0, "change": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 11, "change": 11},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "supporting_providers": 12, "change": 1}
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 12, "change": 1},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

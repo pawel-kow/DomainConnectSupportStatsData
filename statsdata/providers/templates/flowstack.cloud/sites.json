@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-10T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "flowstack.cloud/sites/metadata": {"title": "flowstack.cloud/sites - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "FlowStack", "service_provider_id": "flowstack.cloud", "service_id": "sites", "name": "FlowStack sites on your domain", "version": 1, "description": "Puts your organisation's FlowStack sites (sign-in, admin, support, feedback, Learning Zone, rosters, hiring, careers and chat) on your own domain.", "variable_description": "No variables. host is the subdomain the FlowStack sites go under, e.g. flowstack for flowstack.example.com. Each group is one FlowStack site; FlowStack applies only the groups for the products the organisation uses.", "logo_url": "https://login.flowstack.cloud/img/flowstack-icon-180.png", "template_sha": "a6fdf7197e7c74c7316a6b570982b0a851c52dd8", "created_at": "2026-12-07 18:46:55", "updated_at": "2026-12-07 18:46:55"}
 ], "footer": null},
@@ -108,6 +108,7 @@
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 0, "change": 0},
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 13, "change": 13},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 13, "change": 0},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 1}
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 14, "change": 1},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

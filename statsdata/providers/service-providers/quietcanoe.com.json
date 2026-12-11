@@ -1,15 +1,15 @@
-{"generated_at": "2026-12-10T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "quietcanoe.com", "name": "Quiet Canoe", "first_added_at": "2026-12-09 20:14:58", "last_updated_at": "2026-12-09 20:14:58"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 4, "supported_templates": 0, "supporting_dns_providers": 0, "reach_domains": 0, "reach_pct": 0.0}
+{"templates": 4, "supported_templates": 4, "supporting_dns_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
-{"name": "Start email spoofing reports", "service_id": "dmarc-monitor", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 0, "reach_domains": 0, "reach_pct": 0.0},
-{"name": "Send fake email to spam", "service_id": "dmarc-quarantine", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 0, "reach_domains": 0, "reach_pct": 0.0},
-{"name": "Block fake email", "service_id": "dmarc-reject", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 0, "reach_domains": 0, "reach_pct": 0.0},
-{"name": "Encrypted delivery reports", "service_id": "tls-reports", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 0, "reach_domains": 0, "reach_pct": 0.0}
+{"name": "Start email spoofing reports", "service_id": "dmarc-monitor", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385},
+{"name": "Send fake email to spam", "service_id": "dmarc-quarantine", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385},
+{"name": "Block fake email", "service_id": "dmarc-reject", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385},
+{"name": "Encrypted delivery reports", "service_id": "tls-reports", "version": 1, "added_at": "2026-12-09 20:14:58", "updated_at": "2026-12-09 20:14:58", "supporting_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "dmarc-monitor", "supporting_providers": 0},
@@ -308,9 +308,13 @@
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "service_id": "dmarc-quarantine", "supporting_providers": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "service_id": "dmarc-reject", "supporting_providers": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "service_id": "tls-reports", "supporting_providers": 0},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "service_id": "dmarc-monitor", "supporting_providers": 0},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "service_id": "dmarc-quarantine", "supporting_providers": 0},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "service_id": "dmarc-reject", "supporting_providers": 0},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "service_id": "tls-reports", "supporting_providers": 0}
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "dmarc-monitor", "supporting_providers": 0},
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "dmarc-quarantine", "supporting_providers": 0},
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "dmarc-reject", "supporting_providers": 0},
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "tls-reports", "supporting_providers": 0},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "dmarc-monitor", "supporting_providers": 14},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "dmarc-quarantine", "supporting_providers": 14},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "dmarc-reject", "supporting_providers": 14},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "tls-reports", "supporting_providers": 14}
 ], "footer": null}
 }}

@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-10T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "range-scope.com", "name": "RangeScope", "first_added_at": "2026-08-06 07:34:27", "last_updated_at": "2026-12-08 15:49:22"}
 ], "footer": null},
@@ -7,7 +7,7 @@
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
 {"name": "RangeScope website (sub-domain)", "service_id": "website", "version": 1, "added_at": "2026-12-08 15:49:22", "updated_at": "2026-12-08 15:49:22", "supporting_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385},
-{"name": "RangeScope website (main domain)", "service_id": "website-apex", "version": 1, "added_at": "2026-12-08 15:49:22", "updated_at": "2026-12-08 15:49:22", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
+{"name": "RangeScope website (main domain)", "service_id": "website-apex", "version": 1, "added_at": "2026-12-08 15:49:22", "updated_at": "2026-12-08 15:49:22", "supporting_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385},
 {"name": "RangeScope email (sub-domain)", "service_id": "email", "version": 1, "added_at": "2026-08-06 07:34:27", "updated_at": "2026-12-08 15:49:22", "supporting_providers": 0, "reach_domains": 0, "reach_pct": 0.0}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
@@ -175,7 +175,9 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "service_id": "website-apex", "supporting_providers": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "service_id": "website", "supporting_providers": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "service_id": "website-apex", "supporting_providers": 0},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "service_id": "website", "supporting_providers": 14},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "service_id": "website-apex", "supporting_providers": 12}
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "website", "supporting_providers": 14},
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "website-apex", "supporting_providers": 12},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "website", "supporting_providers": 14},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "website-apex", "supporting_providers": 14}
 ], "footer": null}
 }}

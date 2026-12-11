@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-10T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "shopsentry.com/emailprotection/metadata": {"title": "shopsentry.com/emailprotection - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Shop Sentry", "service_provider_id": "shopsentry.com", "service_id": "emailprotection", "name": "DMARC reject policy for domains that don't send email", "version": 1, "description": "Publishes a DMARC policy of reject for a domain that sends no email. Shop Sentry only offers it when no DMARC record exists, because some DNS providers add template records next to existing ones.", "variable_description": null, "logo_url": "https://app.shopsentry.com/images/shopsentry-logo.svg", "template_sha": "d35271934e493b53d43e0972903169152696fd97", "created_at": "2026-12-02 22:02:01", "updated_at": "2026-12-02 22:02:01"}
 ], "footer": null},
@@ -101,6 +101,7 @@
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 14, "change": 1},
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 15, "change": 1},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 15, "change": 0},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "supporting_providers": 16, "change": 1}
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 16, "change": 1},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 16, "change": 0}
 ], "footer": null}
 }}

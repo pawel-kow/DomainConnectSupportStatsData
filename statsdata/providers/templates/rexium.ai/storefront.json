@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-10T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "rexium.ai/storefront/metadata": {"title": "rexium.ai/storefront - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Rexium", "service_provider_id": "rexium.ai", "service_id": "storefront", "name": "Website domain", "version": 1, "description": "Points your domain at your Rexium website (pages, online store, sign-up pages and bookings, on Firebase App Hosting) and lets Google issue its HTTPS certificate. Applied once per host: for an apex domain, once at the apex and once with host=www (each host has its own ownership and certificate values).", "variable_description": "ipsuffix: the last number (0-255) of the Firebase App Hosting address assigned to this host. fahclaim: the App Hosting ownership token (002-02-<uuid>). acmelabel: the 16-character label of the certificate challenge record. acmetarget: the start of the certificate challenge target (<uuid>.<n>).", "logo_url": "https://www.rexium.ai/brand/rexium-logo-square.svg", "template_sha": "0f02085d06f78a5c9cad3c08270f3ecea9d16b2e", "created_at": "2026-12-05 15:22:34", "updated_at": "2026-12-05 15:22:34"}
 ], "footer": null},
@@ -102,6 +102,7 @@
 {"sweep_id": 77, "started_at": "2026-12-07 02:00:14", "completed_at": "2026-12-07 10:58:09", "supporting_providers": 0, "change": 0},
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 0, "change": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 14, "change": 14},
-{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": null, "supporting_providers": 15, "change": 1}
+{"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 15, "change": 1},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}
