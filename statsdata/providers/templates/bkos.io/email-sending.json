@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "bkos.io/email-sending/metadata": {"title": "bkos.io/email-sending - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "BKOS", "service_provider_id": "bkos.io", "service_id": "email-sending", "name": "BKOS outgoing email", "version": 1, "description": "Add outgoing email DNS records for BKOS via Mailtrap without changing inbound MX or overwriting an existing DMARC policy.", "variable_description": "%mtCode%: Mailtrap domain verification CNAME suffix after mt (e.g. 47 for mt47). %dkim1% and %dkim2%: Mailtrap DKIM selector prefixes before ._domainkey (e.g. rwmt1, rwmt2). %spfRules%: optional SPF mechanisms merged via SPFM. %dmarcParams%: DMARC policy parameters after v=DMARC1; when no DMARC policy exists. Only selected groups are applied.", "logo_url": "https://www.thesuccessfulbookkeeper.com/hubfs/BKOS/tsb-bkos-lockup-light.svg", "template_sha": "6a7064649440c534df8d9f7faadbfd1b49c0167b", "created_at": "2026-12-08 21:11:19", "updated_at": "2026-12-08 21:11:19"}
 ], "footer": null},
@@ -105,6 +105,7 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 0, "change": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 11, "change": 11},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 12, "change": 1},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 2}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "supporting_providers": 14, "change": 2},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

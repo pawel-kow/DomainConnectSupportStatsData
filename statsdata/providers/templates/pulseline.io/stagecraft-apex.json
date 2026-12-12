@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "pulseline.io/stagecraft-apex/metadata": {"title": "pulseline.io/stagecraft-apex - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Pulse Ventures", "service_provider_id": "pulseline.io", "service_id": "stagecraft-apex", "name": "Stagecraft conference site on your main domain", "version": 2, "description": "Points your main domain at your Stagecraft conference site, and adds the two records that prove you own it.", "variable_description": "%address%: the address Stagecraft asks your main domain to point at; %ownershiptoken%: the token that proves you own the domain; %vercelproof%: the proof the hosting platform asks for when the domain is already used elsewhere (group c, optional), written as the domain, a comma and a code", "logo_url": "https://stagecraft.pulseline.io/images/icons/icon-192.png", "template_sha": "caa8aa01473bc986a3db9cb6780364dead204045", "created_at": "2026-12-07 18:46:30", "updated_at": "2026-12-09 20:12:25"}
 ], "footer": null},
@@ -103,6 +103,7 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 0, "change": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 14, "change": 14},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 15, "change": 1},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "supporting_providers": 15, "change": 0},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

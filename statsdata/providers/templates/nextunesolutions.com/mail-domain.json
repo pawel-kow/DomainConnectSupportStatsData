@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "nextunesolutions.com/mail-domain/metadata": {"title": "nextunesolutions.com/mail-domain - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Nextune Solutions", "service_provider_id": "nextunesolutions.com", "service_id": "mail-domain", "name": "Nextune Mail Domain", "version": 1, "description": "Set up email for your domain with Nextune Mail.", "variable_description": "mxHost is the mail server host name. spfInclude is the SPF include host. dkimSelector is the DKIM key name and dkimKey is the DKIM public key. dmarcPolicy is none, quarantine or reject and dmarcReportAddress is the address that receives DMARC reports.", "logo_url": "https://www.nextunesolutions.com/logo.png", "template_sha": "1e073d73b782fface7ac3d4d55913afd350d6875", "created_at": "2026-12-08 15:48:32", "updated_at": "2026-12-08 15:48:32"}
 ], "footer": null},
@@ -103,6 +103,7 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 0, "change": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 11, "change": 11},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 12, "change": 1},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 2}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "supporting_providers": 14, "change": 2},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

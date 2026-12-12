@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "astraru.com/hosted-site-v1/metadata": {"title": "astraru.com/hosted-site-v1 - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Astra", "service_provider_id": "astraru.com", "service_id": "hosted-site-v1", "name": "Astra Sites", "version": 1, "description": "Connect a domain or subdomain to a published Astra site.", "variable_description": "IP is the IPv4 address serving the site. PROOF is the project-specific value Astra checks before activating the domain.", "logo_url": "https://astraru.com/_static/framerusercontent.com/images/BZAL8HBMXmtOqv3Lq1oSzuNcM.svg", "template_sha": "9f5cf1b4e73462fe034a93d7ae57d451727a4b39", "created_at": "2026-12-08 17:54:08", "updated_at": "2026-12-08 17:54:08"}
 ], "footer": null},
@@ -101,6 +101,7 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 0, "change": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 10, "change": 10},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 12, "change": 2},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 2}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "supporting_providers": 14, "change": 2},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

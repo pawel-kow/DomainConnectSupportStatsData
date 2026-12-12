@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "mailpanda.ai/klaviyo-sending-domain/metadata": {"title": "mailpanda.ai/klaviyo-sending-domain - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "MailPanda", "service_provider_id": "mailpanda.ai", "service_id": "klaviyo-sending-domain", "name": "Klaviyo branded sending domain", "version": 1, "description": "Lets MailPanda connect a brand's own domain to Klaviyo for sending: the send subdomain and two DKIM selectors point at Klaviyo, Klaviyo's site verification record proves the brand owns the domain, and, for a domain without one, a DMARC policy that starts at p=none.", "variable_description": "kdns: the Klaviyo DNS label the records point to (1 in 1.klaviyodns.com). sel1, sel2: the DKIM selectors Klaviyo issued for the domain, e.g. km1 and km2. siteid: the Klaviyo account's public API key, used in Klaviyo's site verification record.", "logo_url": "https://mailpanda.ai/brand/logo-mark.svg", "template_sha": "f51c5726f26833004d984c89df2ac3b35345ef69", "created_at": "2026-12-09 20:13:53", "updated_at": "2026-12-09 20:13:53"}
 ], "footer": null},
@@ -104,6 +104,7 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 0, "change": 0},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 0, "change": 0},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 12, "change": 12},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 2}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "supporting_providers": 14, "change": 2},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

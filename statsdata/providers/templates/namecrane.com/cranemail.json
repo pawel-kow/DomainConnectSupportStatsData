@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "namecrane.com/cranemail/metadata": {"title": "namecrane.com/cranemail - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "NameCrane", "service_provider_id": "namecrane.com", "service_id": "cranemail", "name": "CraneMail", "version": 1, "description": "Sets a domain up for CraneMail email hosting: the domain ownership check, MX records (straight to the mail server, or through the MXFilter spam filter), the mail and autodiscover hostnames, SPF, DKIM and DMARC. Each part is its own group, and only the parts a domain is missing are applied.", "variable_description": "server: the CraneMail server's name under workspace.org (us1 for us1.workspace.org). dkimselector, dkimkey: the domain's DKIM selector and public key. verifytoken: the domain's ownership check code, which CraneMail looks for as the whole value of the craneverify TXT record.", "logo_url": "https://namecrane.com/images/logo.svg", "template_sha": "046d8955d9249e640f3634d7f564c972634fb897", "created_at": "2026-12-05 15:21:18", "updated_at": "2026-12-05 15:21:18"}
 ], "footer": null},
@@ -112,6 +112,7 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 15, "change": 1},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 15, "change": 0},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 16, "change": 1},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 16, "change": 0}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "supporting_providers": 16, "change": 0},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "supporting_providers": 16, "change": 0}
 ], "footer": null}
 }}

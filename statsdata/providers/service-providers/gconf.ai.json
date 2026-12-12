@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "gconf.ai", "name": "GConf.ai", "first_added_at": "2026-12-10 22:10:24", "last_updated_at": "2026-12-10 22:10:24"}
 ], "footer": null},
@@ -6,9 +6,9 @@
 {"templates": 3, "supported_templates": 3, "supporting_dns_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
+{"name": "GConf.ai site on a root domain", "service_id": "site-apex", "version": 1, "added_at": "2026-12-10 22:10:24", "updated_at": "2026-12-10 22:10:24", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
 {"name": "GConf.ai site on a root domain with www", "service_id": "site-apex-www", "version": 1, "added_at": "2026-12-10 22:10:24", "updated_at": "2026-12-10 22:10:24", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
-{"name": "GConf.ai site on a subdomain", "service_id": "site-subdomain", "version": 1, "added_at": "2026-12-10 22:10:24", "updated_at": "2026-12-10 22:10:24", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
-{"name": "GConf.ai site on a root domain", "service_id": "site-apex", "version": 1, "added_at": "2026-12-10 22:10:24", "updated_at": "2026-12-10 22:10:24", "supporting_providers": 11, "reach_domains": 87292, "reach_pct": 0.045191967730868345}
+{"name": "GConf.ai site on a subdomain", "service_id": "site-subdomain", "version": 1, "added_at": "2026-12-10 22:10:24", "updated_at": "2026-12-10 22:10:24", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "site-apex", "supporting_providers": 0},
@@ -236,8 +236,11 @@
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "site-apex", "supporting_providers": 0},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "site-apex-www", "supporting_providers": 0},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "service_id": "site-subdomain", "supporting_providers": 0},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "site-apex", "supporting_providers": 11},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "site-apex-www", "supporting_providers": 12},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "service_id": "site-subdomain", "supporting_providers": 12}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "service_id": "site-apex", "supporting_providers": 11},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "service_id": "site-apex-www", "supporting_providers": 12},
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "service_id": "site-subdomain", "supporting_providers": 12},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "site-apex", "supporting_providers": 12},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "site-apex-www", "supporting_providers": 12},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "site-subdomain", "supporting_providers": 12}
 ], "footer": null}
 }}

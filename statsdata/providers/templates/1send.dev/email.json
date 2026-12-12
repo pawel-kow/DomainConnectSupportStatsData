@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-11T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "1send.dev/email/metadata": {"title": "1send.dev/email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "1send", "service_provider_id": "1send.dev", "service_id": "email", "name": "1send email sending", "version": 1, "description": "Sets up a domain to send email through 1send: a DKIM key, and a MAIL FROM subdomain with its MX and SPF records.", "variable_description": "dkimkey is the domain's DKIM public key (base64). region is the Amazon SES region that sends the email, e.g. eu-west-1.", "logo_url": "https://1send.dev/brand/1send-mark.svg", "template_sha": "19b2ff2be34cd85f59d4f254dc728fdc2fc1bb19", "created_at": "2026-12-04 14:31:01", "updated_at": "2026-12-04 14:31:01"}
 ], "footer": null},
@@ -104,6 +104,7 @@
 {"sweep_id": 78, "started_at": "2026-12-08 02:00:13", "completed_at": "2026-12-08 07:55:14", "supporting_providers": 15, "change": 1},
 {"sweep_id": 79, "started_at": "2026-12-09 02:00:13", "completed_at": "2026-12-09 21:29:48", "supporting_providers": 15, "change": 0},
 {"sweep_id": 80, "started_at": "2026-12-10 02:00:13", "completed_at": "2026-12-10 23:53:39", "supporting_providers": 16, "change": 1},
-{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": null, "supporting_providers": 16, "change": 0}
+{"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "supporting_providers": 16, "change": 0},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "supporting_providers": 16, "change": 0}
 ], "footer": null}
 }}
