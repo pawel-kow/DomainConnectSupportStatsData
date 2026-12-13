@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-12T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-13T06:00:06Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "eteacher.pro", "name": "eTeacher PRO", "first_added_at": "2026-12-10 22:10:19", "last_updated_at": "2026-12-11 23:02:03"}
 ], "footer": null},
@@ -6,12 +6,12 @@
 {"templates": 6, "supported_templates": 6, "supporting_dns_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
+{"name": "Sign-in", "service_id": "login-host", "version": 1, "added_at": "2026-12-11 23:02:00", "updated_at": "2026-12-11 23:02:00", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
 {"name": "WhatsApp business domain verification", "service_id": "meta-domain-verification", "version": 1, "added_at": "2026-12-11 23:01:47", "updated_at": "2026-12-11 23:01:47", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
 {"name": "Email sending DMARC", "service_id": "sender-dmarc", "version": 1, "added_at": "2026-12-11 23:02:03", "updated_at": "2026-12-11 23:02:03", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
 {"name": "Email sending", "service_id": "ses-sender", "version": 1, "added_at": "2026-12-10 22:10:47", "updated_at": "2026-12-10 22:10:47", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
 {"name": "Student Desktop", "service_id": "student-desktop-host", "version": 1, "added_at": "2026-12-10 22:10:19", "updated_at": "2026-12-11 23:01:56", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
-{"name": "Link tracking", "service_id": "tracking-host", "version": 1, "added_at": "2026-12-10 22:10:19", "updated_at": "2026-12-10 22:10:19", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152},
-{"name": "Sign-in", "service_id": "login-host", "version": 1, "added_at": "2026-12-11 23:02:00", "updated_at": "2026-12-11 23:02:00", "supporting_providers": 11, "reach_domains": 87085, "reach_pct": 0.04508480169823889}
+{"name": "Link tracking", "service_id": "tracking-host", "version": 1, "added_at": "2026-12-10 22:10:19", "updated_at": "2026-12-10 22:10:19", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "login-host", "supporting_providers": 0},
@@ -470,11 +470,17 @@
 {"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "service_id": "ses-sender", "supporting_providers": 11},
 {"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "service_id": "student-desktop-host", "supporting_providers": 0},
 {"sweep_id": 81, "started_at": "2026-12-11 02:00:12", "completed_at": "2026-12-12 04:38:26", "service_id": "tracking-host", "supporting_providers": 12},
-{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "login-host", "supporting_providers": 11},
-{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "meta-domain-verification", "supporting_providers": 12},
-{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "sender-dmarc", "supporting_providers": 12},
-{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "ses-sender", "supporting_providers": 12},
-{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "student-desktop-host", "supporting_providers": 12},
-{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": null, "service_id": "tracking-host", "supporting_providers": 12}
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "login-host", "supporting_providers": 11},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "meta-domain-verification", "supporting_providers": 12},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "sender-dmarc", "supporting_providers": 12},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "ses-sender", "supporting_providers": 12},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "student-desktop-host", "supporting_providers": 12},
+{"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "tracking-host", "supporting_providers": 12},
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "login-host", "supporting_providers": 12},
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "meta-domain-verification", "supporting_providers": 12},
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "sender-dmarc", "supporting_providers": 12},
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "ses-sender", "supporting_providers": 12},
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "student-desktop-host", "supporting_providers": 12},
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "tracking-host", "supporting_providers": 12}
 ], "footer": null}
 }}
