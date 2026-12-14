@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-13T06:00:06Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-14T06:00:06Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "discoverj.com", "name": "DiscoverJ", "first_added_at": "2026-12-02 01:35:28", "last_updated_at": "2026-12-10 22:12:51"}
 ], "footer": null},
@@ -7,7 +7,7 @@
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
 {"name": "Journal website", "service_id": "journal-domain", "version": 2, "added_at": "2026-12-02 01:35:28", "updated_at": "2026-12-03 06:34:56", "supporting_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
-{"name": "Journal website: bare domain to www", "service_id": "journal-apex", "version": 1, "added_at": "2026-12-10 22:12:51", "updated_at": "2026-12-10 22:12:51", "supporting_providers": 10, "reach_domains": 20499, "reach_pct": 0.010612543492130666}
+{"name": "Journal website: bare domain to www", "service_id": "journal-apex", "version": 1, "added_at": "2026-12-10 22:12:51", "updated_at": "2026-12-10 22:12:51", "supporting_providers": 11, "reach_domains": 317738, "reach_pct": 0.16449623611408426}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "journal-apex", "supporting_providers": 0},
@@ -165,6 +165,8 @@
 {"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "journal-apex", "supporting_providers": 10},
 {"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "journal-domain", "supporting_providers": 16},
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "journal-apex", "supporting_providers": 10},
-{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "journal-domain", "supporting_providers": 16}
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "journal-domain", "supporting_providers": 16},
+{"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": null, "service_id": "journal-apex", "supporting_providers": 11},
+{"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": null, "service_id": "journal-domain", "supporting_providers": 16}
 ], "footer": null}
 }}

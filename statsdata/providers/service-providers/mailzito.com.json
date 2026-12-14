@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-13T06:00:06Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-14T06:00:06Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "mailzito.com", "name": "MailZito", "first_added_at": "2026-08-06 07:34:06", "last_updated_at": "2026-12-02 01:38:00"}
 ], "footer": null},
@@ -6,7 +6,7 @@
 {"templates": 3, "supported_templates": 3, "supporting_dns_providers": 17, "reach_domains": 69899732, "reach_pct": 36.18781140242342}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
-{"name": "Email sending (newsletters)", "service_id": "sendingdomain", "version": 1, "added_at": "2026-08-06 07:34:06", "updated_at": "2026-11-23 17:40:20", "supporting_providers": 16, "reach_domains": 69899732, "reach_pct": 36.18781140242342},
+{"name": "Email sending (newsletters)", "service_id": "sendingdomain", "version": 1, "added_at": "2026-08-06 07:34:06", "updated_at": "2026-11-23 17:40:20", "supporting_providers": 17, "reach_domains": 69899732, "reach_pct": 36.18781140242342},
 {"name": "Newsletter archive on your domain", "service_id": "archive", "version": 1, "added_at": "2026-12-02 01:38:00", "updated_at": "2026-12-02 01:38:00", "supporting_providers": 15, "reach_domains": 40538400, "reach_pct": 20.987147329205804},
 {"name": "Logo in inbox (DMARC + BIMI)", "service_id": "bimi", "version": 1, "added_at": "2026-11-30 18:41:33", "updated_at": "2026-11-30 18:41:33", "supporting_providers": 15, "reach_domains": 40538400, "reach_pct": 20.987147329205804}
 ], "footer": null},
@@ -183,6 +183,8 @@
 {"sweep_id": 82, "started_at": "2026-12-12 02:00:14", "completed_at": "2026-12-12 21:22:57", "service_id": "bimi", "supporting_providers": 15},
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "archive", "supporting_providers": 15},
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "bimi", "supporting_providers": 15},
-{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "sendingdomain", "supporting_providers": 16}
+{"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": null, "service_id": "sendingdomain", "supporting_providers": 17},
+{"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": null, "service_id": "archive", "supporting_providers": 15},
+{"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": null, "service_id": "bimi", "supporting_providers": 15}
 ], "footer": null}
 }}
