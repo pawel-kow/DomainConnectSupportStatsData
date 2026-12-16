@@ -1,9 +1,9 @@
-{"generated_at": "2026-12-15T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-16T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "seqra.app", "name": "Seqra", "first_added_at": "2026-12-03 06:33:49", "last_updated_at": "2026-12-12 21:47:00"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 7, "supported_templates": 6, "supporting_dns_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403}
+{"templates": 7, "supported_templates": 7, "supporting_dns_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
 {"name": "DMARC record", "service_id": "dmarc", "version": 1, "added_at": "2026-12-03 06:33:49", "updated_at": "2026-12-03 06:33:49", "supporting_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
@@ -11,8 +11,8 @@
 {"name": "SPF senders", "service_id": "spf", "version": 1, "added_at": "2026-12-03 06:33:49", "updated_at": "2026-12-03 06:33:49", "supporting_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
 {"name": "SMTP TLS reporting", "service_id": "tlsrpt", "version": 2, "added_at": "2026-12-03 06:33:49", "updated_at": "2026-12-12 21:47:00", "supporting_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
 {"name": "Certificate authorities (CAA)", "service_id": "caa", "version": 1, "added_at": "2026-12-03 06:33:49", "updated_at": "2026-12-03 06:33:49", "supporting_providers": 15, "reach_domains": 66016305, "reach_pct": 34.17732123529261},
-{"name": "Domain ownership verification", "service_id": "verify", "version": 1, "added_at": "2026-12-08 20:56:42", "updated_at": "2026-12-08 20:56:42", "supporting_providers": 13, "reach_domains": 384716, "reach_pct": 0.19917143675879512},
-{"name": "DMARC record with reports", "service_id": "dmarc-reports", "version": 1, "added_at": "2026-12-12 21:46:56", "updated_at": "2026-12-12 21:46:56", "supporting_providers": 0, "reach_domains": 0, "reach_pct": 0.0}
+{"name": "DMARC record with reports", "service_id": "dmarc-reports", "version": 1, "added_at": "2026-12-12 21:46:56", "updated_at": "2026-12-12 21:46:56", "supporting_providers": 15, "reach_domains": 40538400, "reach_pct": 20.987147329205804},
+{"name": "Domain ownership verification", "service_id": "verify", "version": 1, "added_at": "2026-12-08 20:56:42", "updated_at": "2026-12-08 20:56:42", "supporting_providers": 13, "reach_domains": 384716, "reach_pct": 0.19917143675879512}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "caa", "supporting_providers": 0},
@@ -568,12 +568,19 @@
 {"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": "2026-12-14 11:38:41", "service_id": "spf", "supporting_providers": 16},
 {"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": "2026-12-14 11:38:41", "service_id": "tlsrpt", "supporting_providers": 16},
 {"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": "2026-12-14 11:38:41", "service_id": "verify", "supporting_providers": 13},
-{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": null, "service_id": "caa", "supporting_providers": 15},
-{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": null, "service_id": "dmarc", "supporting_providers": 16},
-{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": null, "service_id": "dmarc-reports", "supporting_providers": 0},
-{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": null, "service_id": "mta-sts", "supporting_providers": 16},
-{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": null, "service_id": "spf", "supporting_providers": 16},
-{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": null, "service_id": "tlsrpt", "supporting_providers": 16},
-{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": null, "service_id": "verify", "supporting_providers": 13}
+{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "service_id": "caa", "supporting_providers": 15},
+{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "service_id": "dmarc", "supporting_providers": 16},
+{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "service_id": "dmarc-reports", "supporting_providers": 0},
+{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "service_id": "mta-sts", "supporting_providers": 16},
+{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "service_id": "spf", "supporting_providers": 16},
+{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "service_id": "tlsrpt", "supporting_providers": 16},
+{"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "service_id": "verify", "supporting_providers": 13},
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "service_id": "caa", "supporting_providers": 15},
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "service_id": "dmarc", "supporting_providers": 16},
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "service_id": "dmarc-reports", "supporting_providers": 15},
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "service_id": "mta-sts", "supporting_providers": 16},
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "service_id": "spf", "supporting_providers": 16},
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "service_id": "tlsrpt", "supporting_providers": 16},
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "service_id": "verify", "supporting_providers": 13}
 ], "footer": null}
 }}
