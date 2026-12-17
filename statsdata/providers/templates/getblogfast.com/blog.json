@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-16T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-17T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "getblogfast.com/blog/metadata": {"title": "getblogfast.com/blog - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "BlogFast", "service_provider_id": "getblogfast.com", "service_id": "blog", "name": "BlogFast blog on your subdomain", "version": 1, "description": "Points a subdomain such as blog.example.com at a BlogFast blog with a CNAME record, plus the Cloudflare for SaaS ownership TXT record when the blog uses TXT validation.", "variable_description": "%target%: the CNAME target, cname. plus the BlogFast hosted domain, for example cname.blogfast.blog; %ownership%: the per-hostname ownership token Cloudflare for SaaS issues, published at _cf-custom-hostname under the host", "logo_url": "https://getblogfast.com/favicon.svg", "template_sha": "4713c5fc2a94f4ce8c3491415a16c52237dcbaff", "created_at": "2026-12-12 21:47:30", "updated_at": "2026-12-12 21:47:30"}
 ], "footer": null},
@@ -107,6 +107,7 @@
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": "2026-12-14 11:20:10", "supporting_providers": 6, "change": 6},
 {"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": "2026-12-14 11:38:41", "supporting_providers": 13, "change": 7},
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 13, "change": 0},
-{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "supporting_providers": 15, "change": 2}
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 15, "change": 2},
+{"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

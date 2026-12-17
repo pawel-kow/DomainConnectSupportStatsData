@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-16T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-17T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "fixmydomain.net/dkim-txt/metadata": {"title": "fixmydomain.net/dkim-txt - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Fix My Domain", "service_provider_id": "fixmydomain.net", "service_id": "dkim-txt", "name": "One-time DKIM TXT setup", "version": 1, "description": "Publish one email-provider DKIM public-key TXT record. Only the selector's _domainkey name is changed; no private key or ongoing access is requested.", "variable_description": "%selector1%: validated relative DKIM selector, without the ._domainkey suffix or base domain. %value1%: complete validated public DKIM TXT value supplied by the email provider. The full value is required because provider-specified DKIM tag sets differ and may omit the optional v=DKIM1 tag; a fixed service prefix would invalidate the record.", "logo_url": "https://fixmydomain.net/icon.svg", "template_sha": "ea91793fda7b7dcc8d4ce02de54cb995c744002f", "created_at": "2026-12-14 21:20:39", "updated_at": "2026-12-14 21:20:39"}
 ], "footer": null},
@@ -105,6 +105,7 @@
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": "2026-12-14 11:20:10", "supporting_providers": 0, "change": 0},
 {"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": "2026-12-14 11:38:41", "supporting_providers": 0, "change": 0},
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 14, "change": 14},
-{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 14, "change": 0},
+{"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}
