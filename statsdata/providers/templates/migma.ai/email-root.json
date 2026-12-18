@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-17T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-18T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "migma.ai/email-root/metadata": {"title": "migma.ai/email-root - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Migma", "service_provider_id": "migma.ai", "service_id": "email-root", "name": "Email Sending", "version": 1, "description": "Authenticate your domain to send email through Migma: DKIM, a bounce (Return-Path) subdomain and ownership for the main domain and its notify. subdomain.", "variable_description": "mainDkim1-3, notifyDkim1-3, sendDkim1-3: Amazon SES DKIM tokens for the main domain, notify.<host> and send.<host>. mainOwnership, notifyOwnership, sendOwnership: Migma ownership tokens. region: Amazon SES region (e.g. us-east-1). Each group is applied only for an identity the account has; dmarc groups only when the host has no DMARC record.", "logo_url": "https://migma.ai/brandkit/cube/SVG/light.svg", "template_sha": "493e2af94f04df8135d171d0638645866f8a101d", "created_at": "2026-12-10 17:33:08", "updated_at": "2026-12-10 17:33:08"}
 ], "footer": null},
@@ -128,6 +128,7 @@
 {"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": "2026-12-14 11:38:41", "supporting_providers": 13, "change": 1},
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 13, "change": 0},
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 15, "change": 2},
-{"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 15, "change": 0},
+{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

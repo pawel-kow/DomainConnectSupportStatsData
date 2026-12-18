@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-17T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-18T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "balancete.app/email/metadata": {"title": "balancete.app/email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Balancete", "service_provider_id": "balancete.app", "service_id": "email", "name": "Email sending", "version": 1, "description": "DKIM records that let Balancete send email from an accounting firm's domain", "variable_description": "dkim1, dkim2 and dkim3 are the three DKIM tokens issued for the domain", "logo_url": null, "template_sha": "bef9c91b585b337d790d5a0204fba674fddd5210", "created_at": "2026-12-15 00:56:09", "updated_at": "2026-12-15 00:56:09"}
 ], "footer": null},
@@ -108,6 +108,7 @@
 {"sweep_id": 84, "started_at": "2026-12-14 02:00:14", "completed_at": "2026-12-14 11:38:41", "supporting_providers": 0, "change": 0},
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 11, "change": 11},
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 14, "change": 3},
-{"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 14, "change": 0},
+{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}
