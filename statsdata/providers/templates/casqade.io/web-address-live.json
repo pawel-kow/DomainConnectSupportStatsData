@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-18T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-19T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "casqade.io/web-address-live/metadata": {"title": "casqade.io/web-address-live - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Casqade", "service_provider_id": "casqade.io", "service_id": "web-address-live", "name": "Web address go live", "version": 1, "description": "Points a web address at the Casqade storefront.", "variable_description": "target: the Casqade hostname the web address points to", "logo_url": "https://casqade.io/logo.svg", "template_sha": "fa81f9964e9dbcb7af69c3840e16c735446c5eea", "created_at": "2026-12-13 21:04:11", "updated_at": "2026-12-13 21:04:11"}
 ], "footer": null},
@@ -107,6 +107,7 @@
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 12, "change": 0},
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 14, "change": 2},
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 14, "change": 0},
-{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 14, "change": 0},
+{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

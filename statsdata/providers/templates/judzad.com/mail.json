@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-18T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-19T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "judzad.com/mail/metadata": {"title": "judzad.com/mail - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Judzad", "service_provider_id": "judzad.com", "service_id": "mail", "name": "Judzad Mail", "version": 1, "description": "Connects a domain to Judzad hosted email: ownership verification, inbound mail (MX), SPF, DMARC and, once ownership is verified, the DKIM signing key.", "variable_description": "token: ownership verification token issued for the domain; dkimKey: base64 DKIM public key generated for the domain", "logo_url": null, "template_sha": "0ca7a4bedfca9e11f7ad45505f17b45ad6acb5ca", "created_at": "2026-12-10 22:09:18", "updated_at": "2026-12-10 22:09:18"}
 ], "footer": null},
@@ -110,6 +110,7 @@
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 13, "change": 0},
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 13, "change": 0},
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 13, "change": 0},
-{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 13, "change": 0},
+{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

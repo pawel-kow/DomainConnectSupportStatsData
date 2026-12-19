@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-18T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-19T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "ordivo.co.uk/website/metadata": {"title": "ordivo.co.uk/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Ordivo", "service_provider_id": "ordivo.co.uk", "service_id": "website", "name": "Restaurant website", "version": 1, "description": "Opens your Ordivo restaurant website on your own domain (www and the bare name).", "variable_description": "No variables.", "logo_url": "https://ordivo.co.uk/icon.png", "template_sha": "4c406bb647a7fd8c8a4fcefc4f7861c527ae0a31", "created_at": "2026-12-10 22:09:36", "updated_at": "2026-12-10 22:09:36"}
 ], "footer": null},
@@ -107,6 +107,7 @@
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 11, "change": 0},
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 13, "change": 2},
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 13, "change": 0},
-{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 13, "change": 0},
+{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}
