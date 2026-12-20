@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-19T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-20T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "scaleflo.ai/google-site-verification/metadata": {"title": "scaleflo.ai/google-site-verification - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Scaleflo AI", "service_provider_id": "scaleflo.ai", "service_id": "google-site-verification", "name": "Google Search Console verification", "version": 1, "description": "Adds the TXT record Google Search Console uses to verify that you own this domain, so Scaleflo AI can read your search data and submit your sitemap.", "variable_description": "token: the verification value Google issued for this domain (the part after google-site-verification=)", "logo_url": "https://app.scaleflo.ai/icon-512.png", "template_sha": "0a8dc12dba892f5c1e3b3b82843ab38328134620", "created_at": "2026-12-16 02:03:50", "updated_at": "2026-12-16 02:03:50"}
 ], "footer": null},
@@ -106,6 +106,7 @@
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 0, "change": 0},
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 0, "change": 0},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 12, "change": 12},
-{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 12, "change": 0},
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-19T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-20T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "domains-twr.com/connect/metadata": {"title": "domains-twr.com/connect - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "The White Rabbit", "service_provider_id": "domains-twr.com", "service_id": "connect", "name": "The White Rabbit custom domain", "version": 1, "description": "Points a subdomain at The White Rabbit (connect.domains-twr.com) and/or adds a TXT record that proves ownership of it.", "variable_description": "%token%: verification token issued by The White Rabbit for this subdomain (group verification).", "logo_url": "https://images.thewhiterabbit.app/brand/twr-icon.png", "template_sha": "4f65cf9ea562af1e5574dd43a82eefac158a8470", "created_at": "2026-12-14 18:35:37", "updated_at": "2026-12-14 18:35:37"}
 ], "footer": null},
@@ -107,6 +107,7 @@
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 12, "change": 1},
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 12, "change": 0},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 12, "change": 0},
-{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 12, "change": 0},
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

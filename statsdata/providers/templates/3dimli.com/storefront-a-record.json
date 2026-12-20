@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-19T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-20T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "3dimli.com/storefront-a-record/metadata": {"title": "3dimli.com/storefront-a-record - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "3DIMLI", "service_provider_id": "3dimli.com", "service_id": "storefront-a-record", "name": "Custom Domain (A record)", "version": 1, "description": "Connects your own custom domain to your 3DIMLI store and verifies it through DNS. This A record template supports addresses such as example.com and shop.example.com.", "variable_description": "%ipv4% is the approved hosting IPv4 address provided by 3DIMLI. %verificationToken% is the exact ownership token provided by 3DIMLI.", "logo_url": "https://3dimli.com/icons/3dimli-favicon.svg", "template_sha": "d57a0821c0e7fa074f5260daf0001672b558c4d5", "created_at": "2026-12-18 12:13:44", "updated_at": "2026-12-18 12:13:44"}
 ], "footer": null},
@@ -107,6 +107,7 @@
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 0, "change": 0},
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 0, "change": 0},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 0, "change": 0},
-{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 12}
+{"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 12, "change": 12},
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}
