@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-20T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "handsold.co.uk", "name": "Handsold", "first_added_at": "2026-10-05 13:58:20", "last_updated_at": "2026-12-09 20:14:16"}
 ], "footer": null},
@@ -10,8 +10,8 @@
 {"name": "Your shop on your own domain", "service_id": "shop-domain-apex", "version": 1, "added_at": "2026-10-05 13:58:20", "updated_at": "2026-10-05 13:58:20", "supporting_providers": 14, "reach_domains": 65948452, "reach_pct": 34.14219303813316},
 {"name": "Your shop on your own domain", "service_id": "shop-domain-apex-verify", "version": 1, "added_at": "2026-10-05 13:58:20", "updated_at": "2026-10-05 13:58:20", "supporting_providers": 14, "reach_domains": 65948452, "reach_pct": 34.14219303813316},
 {"name": "Proof your domain is yours", "service_id": "shop-domain-proof", "version": 1, "added_at": "2026-10-05 13:58:20", "updated_at": "2026-10-05 13:58:20", "supporting_providers": 14, "reach_domains": 65948452, "reach_pct": 34.14219303813316},
+{"name": "Your shop on your own domain", "service_id": "shop-hostname-apex", "version": 1, "added_at": "2026-12-08 15:45:32", "updated_at": "2026-12-08 15:45:32", "supporting_providers": 14, "reach_domains": 25881399, "reach_pct": 13.399066906907025},
 {"name": "Your shop on a subdomain you own", "service_id": "shop-hostname", "version": 1, "added_at": "2026-10-05 13:58:20", "updated_at": "2026-12-08 15:45:32", "supporting_providers": 13, "reach_domains": 384716, "reach_pct": 0.19917143675879512},
-{"name": "Your shop on your own domain", "service_id": "shop-hostname-apex", "version": 1, "added_at": "2026-12-08 15:45:32", "updated_at": "2026-12-08 15:45:32", "supporting_providers": 13, "reach_domains": 384716, "reach_pct": 0.19917143675879512},
 {"name": "Your shop on your own domain (www)", "service_id": "shop-hostname-apex-ip", "version": 1, "added_at": "2026-12-08 15:45:32", "updated_at": "2026-12-09 20:14:16", "supporting_providers": 13, "reach_domains": 384716, "reach_pct": 0.19917143675879512}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
@@ -359,6 +359,8 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "shop-domain-proof", "supporting_providers": 14},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "shop-hostname", "supporting_providers": 13},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "shop-hostname-apex", "supporting_providers": 13},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "shop-hostname-apex-ip", "supporting_providers": 13}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "shop-hostname-apex-ip", "supporting_providers": 13},
+{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": null, "service_id": "shop-hostname-apex", "supporting_providers": 14},
+{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": null, "service_id": "shop-hostname-apex-ip", "supporting_providers": 13}
 ], "footer": null}
 }}

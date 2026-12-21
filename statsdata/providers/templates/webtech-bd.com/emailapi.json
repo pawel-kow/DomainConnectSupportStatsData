@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-20T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "webtech-bd.com/emailapi/metadata": {"title": "webtech-bd.com/emailapi - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "WebTech BD", "service_provider_id": "webtech-bd.com", "service_id": "emailapi", "name": "Email API sending domain", "version": 1, "description": "Adds the DKIM key and ownership-proof TXT records that let this domain send mail through the WebTech BD Email API.", "variable_description": "%dkimselector%: DKIM selector label assigned to the sending domain; %dkimkey%: base64 RSA public key (the p= value of the DKIM record); %verifytoken%: random alphanumeric token proving the domain belongs to the WebTech BD Email API account", "logo_url": "https://webtech-bd.com/images/brand/logo-horizontal.png", "template_sha": "fe3e2ed358c6f2b4be31871307b97063e235ca73", "created_at": "2026-12-11 23:02:37", "updated_at": "2026-12-11 23:02:37"}
 ], "footer": null},
@@ -111,6 +111,7 @@
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 15, "change": 0},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 15, "change": 0},
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 15, "change": 0},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 15, "change": 0},
+{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

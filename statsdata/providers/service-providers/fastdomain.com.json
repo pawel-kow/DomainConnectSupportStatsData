@@ -1,14 +1,14 @@
-{"generated_at": "2026-12-20T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "fastdomain.com", "name": "Fastdomain", "first_added_at": "2020-10-19 18:07:29", "last_updated_at": "2021-04-20 15:17:17"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 3, "supported_templates": 3, "supporting_dns_providers": 416, "reach_domains": 40562607, "reach_pct": 20.99967954249982}
+{"templates": 3, "supported_templates": 3, "supporting_dns_providers": 413, "reach_domains": 40562447, "reach_pct": 20.999596708851413}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
-{"name": "Mail", "service_id": "email", "version": 1, "added_at": "2021-04-19 21:00:46", "updated_at": "2021-04-20 15:17:17", "supporting_providers": 415, "reach_domains": 40562473, "reach_pct": 20.999610169319276},
-{"name": "Hosting and Mail", "service_id": "hosting_and_email", "version": 1, "added_at": "2020-10-19 18:07:29", "updated_at": "2021-04-20 15:17:17", "supporting_providers": 415, "reach_domains": 40562473, "reach_pct": 20.999610169319276},
-{"name": "hosting", "service_id": "hosting", "version": 1, "added_at": "2020-10-19 18:07:29", "updated_at": "2021-04-19 21:00:46", "supporting_providers": 415, "reach_domains": 40543829, "reach_pct": 20.989957978438394}
+{"name": "Mail", "service_id": "email", "version": 1, "added_at": "2021-04-19 21:00:46", "updated_at": "2021-04-20 15:17:17", "supporting_providers": 412, "reach_domains": 40562313, "reach_pct": 20.999527335670866},
+{"name": "Hosting and Mail", "service_id": "hosting_and_email", "version": 1, "added_at": "2020-10-19 18:07:29", "updated_at": "2021-04-20 15:17:17", "supporting_providers": 412, "reach_domains": 40562313, "reach_pct": 20.999527335670866},
+{"name": "hosting", "service_id": "hosting", "version": 1, "added_at": "2020-10-19 18:07:29", "updated_at": "2021-04-19 21:00:46", "supporting_providers": 412, "reach_domains": 40543669, "reach_pct": 20.989875144789984}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "email", "supporting_providers": 261},
@@ -62,8 +62,8 @@
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": "2026-12-14 11:20:10", "service_id": "email", "supporting_providers": 415},
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": "2026-12-14 11:20:10", "service_id": "hosting", "supporting_providers": 415},
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": "2026-12-14 11:20:10", "service_id": "hosting_and_email", "supporting_providers": 415},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "email", "supporting_providers": 415},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "hosting", "supporting_providers": 415},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "hosting_and_email", "supporting_providers": 415}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "email", "supporting_providers": 412},
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "hosting", "supporting_providers": 412},
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "hosting_and_email", "supporting_providers": 412}
 ], "footer": null}
 }}

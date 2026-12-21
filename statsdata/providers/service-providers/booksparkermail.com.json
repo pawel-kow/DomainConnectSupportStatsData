@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-20T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "booksparkermail.com", "name": "BookSparker Mail", "first_added_at": "2026-12-04 14:30:55", "last_updated_at": "2026-12-14 18:37:10"}
 ], "footer": null},
@@ -6,9 +6,9 @@
 {"templates": 3, "supported_templates": 3, "supporting_dns_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
+{"name": "BookSparker Mail", "service_id": "links", "version": 1, "added_at": "2026-12-14 18:37:10", "updated_at": "2026-12-14 18:37:10", "supporting_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
 {"name": "BookSparker Mail", "service_id": "mail", "version": 2, "added_at": "2026-12-04 14:30:55", "updated_at": "2026-12-06 15:24:38", "supporting_providers": 16, "reach_domains": 66035083, "reach_pct": 34.18704279935403},
-{"name": "BookSparker Mail", "service_id": "sending", "version": 1, "added_at": "2026-12-04 14:30:55", "updated_at": "2026-12-08 17:54:59", "supporting_providers": 15, "reach_domains": 40538400, "reach_pct": 20.987147329205804},
-{"name": "BookSparker Mail", "service_id": "links", "version": 1, "added_at": "2026-12-14 18:37:10", "updated_at": "2026-12-14 18:37:10", "supporting_providers": 14, "reach_domains": 40241161, "reach_pct": 20.83326363658385}
+{"name": "BookSparker Mail", "service_id": "sending", "version": 1, "added_at": "2026-12-04 14:30:55", "updated_at": "2026-12-08 17:54:59", "supporting_providers": 15, "reach_domains": 40538400, "reach_pct": 20.987147329205804}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "links", "supporting_providers": 0},
@@ -263,6 +263,7 @@
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "service_id": "links", "supporting_providers": 14},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "links", "supporting_providers": 14},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "mail", "supporting_providers": 16},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "sending", "supporting_providers": 15}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "sending", "supporting_providers": 15},
+{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": null, "service_id": "links", "supporting_providers": 16}
 ], "footer": null}
 }}
