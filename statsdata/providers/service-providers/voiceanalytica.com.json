@@ -1,12 +1,12 @@
-{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "voiceanalytica.com", "name": "Voice Analytica", "first_added_at": "2026-12-18 12:14:17", "last_updated_at": "2026-12-18 12:14:17"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 1, "supported_templates": 1, "supporting_dns_providers": 11, "reach_domains": 383611, "reach_pct": 0.19859936687446886}
+{"templates": 1, "supported_templates": 1, "supporting_dns_providers": 13, "reach_domains": 384716, "reach_pct": 0.19917143675879512}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
-{"name": "Email sending", "service_id": "clientsending", "version": 1, "added_at": "2026-12-18 12:14:17", "updated_at": "2026-12-18 12:14:17", "supporting_providers": 11, "reach_domains": 383611, "reach_pct": 0.19859936687446886}
+{"name": "Email sending", "service_id": "clientsending", "version": 1, "added_at": "2026-12-18 12:14:17", "updated_at": "2026-12-18 12:14:17", "supporting_providers": 13, "reach_domains": 384716, "reach_pct": 0.19917143675879512}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "clientsending", "supporting_providers": 0},
@@ -93,7 +93,8 @@
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "service_id": "clientsending", "supporting_providers": 0},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "service_id": "clientsending", "supporting_providers": 0},
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "service_id": "clientsending", "supporting_providers": 0},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "clientsending", "supporting_providers": 7},
-{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": null, "service_id": "clientsending", "supporting_providers": 11}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "service_id": "clientsending", "supporting_providers": 7},
+{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "service_id": "clientsending", "supporting_providers": 13},
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "service_id": "clientsending", "supporting_providers": 13}
 ], "footer": null}
 }}

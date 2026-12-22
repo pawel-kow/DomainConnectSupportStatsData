@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "delicity.com/website/metadata": {"title": "delicity.com/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Delicity", "service_provider_id": "delicity.com", "service_id": "website", "name": "Site Delicity", "version": 1, "description": "Fait pointer le domaine et www vers le site Delicity du restaurant.", "variable_description": "ip : adresse IPv4 du serveur des sites Delicity", "logo_url": "https://delicity.com/marketplace_assets/images/logo.png", "template_sha": "4e236eb90b0f6a97f34e5e6be4d1709598f34ace", "created_at": "2026-12-03 06:35:10", "updated_at": "2026-12-03 06:35:10"}
 ], "footer": null},
@@ -110,6 +110,6 @@
 {"sweep_id": 85, "started_at": "2026-12-15 02:00:12", "completed_at": "2026-12-15 22:31:25", "supporting_providers": 16, "change": 0},
 {"sweep_id": 86, "started_at": "2026-12-16 02:00:14", "completed_at": "2026-12-16 12:11:05", "supporting_providers": 16, "change": 0},
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 16, "change": 0},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 16, "change": 0}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 16, "change": 0}
 ], "footer": null}
 }}

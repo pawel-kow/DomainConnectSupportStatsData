@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "truealter.com/website/metadata": {"title": "truealter.com/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "~alter", "service_provider_id": "truealter.com", "service_id": "website", "name": "Pair your website", "version": 2, "description": "Adds the one _alter TXT record that pairs a website to its ~handle on ~alter. The record is a signed alter1 envelope made on the owner's device; the template fixes its v=alter1 prefix and the variable carries the rest. Re-applying replaces an earlier v=alter1 record at _alter and leaves other TXT records alone.", "variable_description": "%alter%: the signed alter1 envelope after its fixed 'v=alter1; ' prefix (h, pk, ilr, ts, rev, sig and code fields), about 324 characters. serviceName, when passed, names the ~handle that asked for the change ('asked for by ~ana'), so whoever approves can see who asked.", "logo_url": "https://truealter.com/alter-stroke.svg", "template_sha": "8340a9560673afd4fc8aa83e9b647411c4738476", "created_at": "2026-12-16 16:52:01", "updated_at": "2026-12-16 16:52:01"}
 ], "footer": null},
@@ -110,7 +110,8 @@
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 0, "change": 0},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 14, "change": 14},
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 14, "change": 0},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 14, "change": 0},
-{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": null, "supporting_providers": 15, "change": 1}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 14, "change": 0},
+{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 15, "change": 1},
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

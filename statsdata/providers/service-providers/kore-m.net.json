@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "kore-m.net", "name": "KORE。", "first_added_at": "2026-12-05 15:22:38", "last_updated_at": "2026-12-05 15:22:38"}
 ], "footer": null},
@@ -93,6 +93,6 @@
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "service_id": "custom-domain", "supporting_providers": 15},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "service_id": "custom-domain", "supporting_providers": 15},
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "service_id": "custom-domain", "supporting_providers": 15},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "service_id": "custom-domain", "supporting_providers": 15}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "service_id": "custom-domain", "supporting_providers": 15}
 ], "footer": null}
 }}

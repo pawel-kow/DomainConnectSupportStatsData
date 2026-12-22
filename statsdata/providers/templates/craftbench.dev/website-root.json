@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-21T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "craftbench.dev/website-root/metadata": {"title": "craftbench.dev/website-root - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Craftbench", "service_provider_id": "craftbench.dev", "service_id": "website-root", "name": "Craftbench website with root redirect", "version": 1, "description": "Connects www to a website published with Craftbench and securely redirects the root domain to www.", "variable_description": "verifyToken: the site-specific ownership token for www. gatewayProof: the root redirect ownership proof shown in Craftbench domain settings.", "logo_url": "https://app.craftbench.dev/brand/craftbench-mark.svg", "template_sha": "d35b90686e9f50cca40b5d4005bc87bd40398710", "created_at": "2026-12-13 21:05:54", "updated_at": "2026-12-13 21:05:54"}
 ], "footer": null},
@@ -113,7 +113,8 @@
 {"sweep_id": 87, "started_at": "2026-12-17 02:00:12", "completed_at": "2026-12-17 09:17:57", "supporting_providers": 14, "change": 0},
 {"sweep_id": 88, "started_at": "2026-12-18 02:00:12", "completed_at": "2026-12-18 22:15:58", "supporting_providers": 14, "change": 0},
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 14, "change": 0},
-{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": null, "supporting_providers": 14, "change": 0},
-{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": null, "supporting_providers": 15, "change": 1}
+{"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 14, "change": 0},
+{"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 15, "change": 1},
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}
