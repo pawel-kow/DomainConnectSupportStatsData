@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "hedwigai.com/mail/metadata": {"title": "hedwigai.com/mail - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "hedwigai", "service_provider_id": "hedwigai.com", "service_id": "mail", "name": "Mail sending", "version": 1, "description": "Lets an app built on hedwigai send email from this domain, with DKIM and SPF. The website and existing mailboxes are not changed.", "variable_description": "%dkim%: DKIM public key issued for the domain; %region%: region of the mail feedback host, such as us-east-1; %rsend%: label of the return-path host under rmta.net.", "logo_url": "https://app.hedwigai.com/logo-512.png", "template_sha": "96c5c8e79044aba8b6dcef45d408ab5c1a4d79b0", "created_at": "2026-12-16 16:51:56", "updated_at": "2026-12-16 16:51:56"}
 ], "footer": null},
@@ -113,6 +113,7 @@
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 12, "change": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 12, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 13, "change": 1},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 13, "change": 0},
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

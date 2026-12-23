@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "sunday11.com/workspace/metadata": {"title": "sunday11.com/workspace - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Sunday", "service_provider_id": "sunday11.com", "service_id": "workspace", "name": "Sunday workspace", "version": 1, "description": "Connect a DNS hostname to a Sunday workspace and prove that workspace controls the name.", "variable_description": null, "logo_url": "https://sunday11.app/icons/forma-192.png", "template_sha": "8f6905045b3bb06163d5f31a699f5c4f07cfaee9", "created_at": "2026-12-10 22:11:26", "updated_at": "2026-12-10 22:11:26"}
 ], "footer": null},
@@ -114,6 +114,7 @@
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 15, "change": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 15, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 15, "change": 0},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 15, "change": 0},
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

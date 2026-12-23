@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "sendbaze.com/email/metadata": {"title": "sendbaze.com/email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Sendbaze", "service_provider_id": "sendbaze.com", "service_id": "email", "name": "Email sending", "version": 1, "description": "Authenticates a domain for sending email through Sendbaze: three DKIM CNAME records, and an MX and SPF record on the mail return-path subdomain.", "variable_description": "dkim1, dkim2, dkim3: the DKIM selector tokens issued for the domain.", "logo_url": "https://www.sendbaze.com/email/logo.png", "template_sha": "bc71ac22f9e5ad0f0381aa2cb43b1aafcb9249d7", "created_at": "2026-12-21 14:37:01", "updated_at": "2026-12-21 14:37:01"}
 ], "footer": null},
@@ -113,6 +113,7 @@
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 0, "change": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 0, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 0, "change": 0},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 12}
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 12, "change": 12},
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

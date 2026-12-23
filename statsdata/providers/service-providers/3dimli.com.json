@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "3dimli.com", "name": "3DIMLI", "first_added_at": "2026-12-18 12:13:44", "last_updated_at": "2026-12-18 12:13:44"}
 ], "footer": null},
@@ -182,7 +182,9 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "service_id": "storefront-a-record", "supporting_providers": 12},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "service_id": "storefront", "supporting_providers": 13},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "service_id": "storefront-a-record", "supporting_providers": 13},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "service_id": "storefront", "supporting_providers": 13},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "service_id": "storefront-a-record", "supporting_providers": 13}
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "service_id": "storefront", "supporting_providers": 13},
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "service_id": "storefront-a-record", "supporting_providers": 13},
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "service_id": "storefront", "supporting_providers": 13},
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "service_id": "storefront-a-record", "supporting_providers": 13}
 ], "footer": null}
 }}

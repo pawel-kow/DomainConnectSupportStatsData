@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "naturopathfinder.com/verification/metadata": {"title": "naturopathfinder.com/verification - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "NaturopathFinder", "service_provider_id": "naturopathfinder.com", "service_id": "verification", "name": "Company Domain Verification", "version": 1, "description": "Adds one TXT record to prove control of a company domain for a NaturopathFinder listing claim.", "variable_description": "token is the unique suffix of the verification value issued by NaturopathFinder.", "logo_url": "https://naturopathfinder.com/leaf-pin.svg", "template_sha": "9b39e4a68dfd10f3891d71431944bed88183b6c3", "created_at": "2026-12-08 17:52:22", "updated_at": "2026-12-08 17:52:22"}
 ], "footer": null},
@@ -110,6 +110,6 @@
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 13, "change": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 13, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 13, "change": 0},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

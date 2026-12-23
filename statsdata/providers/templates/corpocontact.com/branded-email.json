@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "corpocontact.com/branded-email/metadata": {"title": "corpocontact.com/branded-email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Corpo Contact", "service_provider_id": "corpocontact.com", "service_id": "branded-email", "name": "Corpo Contact branded email", "version": 1, "description": "Authenticate a workspace sending domain with Amazon SES DKIM records and a workspace verification record.", "variable_description": "%dkim1%, %dkim2%, %dkim3%: SES-issued DKIM selectors. %proof%: workspace verification identifier.", "logo_url": null, "template_sha": "1bf06a6a89400c94b1238efd0e122cfe9874fe9c", "created_at": "2026-12-13 21:04:49", "updated_at": "2026-12-13 21:04:49"}
 ], "footer": null},
@@ -115,6 +115,7 @@
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 14, "change": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 14, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 15, "change": 1},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 15, "change": 0},
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}

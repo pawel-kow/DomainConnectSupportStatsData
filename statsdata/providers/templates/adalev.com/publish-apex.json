@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-22T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "adalev.com/publish-apex/metadata": {"title": "adalev.com/publish-apex - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Adalev", "service_provider_id": "adalev.com", "service_id": "publish-apex", "name": "Adalev published app on the root domain", "version": 1, "description": "Points your root domain at the app you published on Adalev and adds the HTTPS certificate check record.", "variable_description": "ipv4 and ipv6 are the app addresses Adalev allocates. app is the Adalev app name (the label before .fly.dev). acmeTarget is the certificate CNAME target Adalev returns for the root domain.", "logo_url": "https://adalev.com/icon.png", "template_sha": "93d496262422853101bf25b84c7b928e0637fbdc", "created_at": "2026-12-12 21:47:04", "updated_at": "2026-12-12 21:47:04"}
 ], "footer": null},
@@ -113,6 +113,7 @@
 {"sweep_id": 89, "started_at": "2026-12-19 02:00:15", "completed_at": "2026-12-20 02:03:48", "supporting_providers": 13, "change": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 13, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 13, "change": 0},
-{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 13, "change": 0},
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}
