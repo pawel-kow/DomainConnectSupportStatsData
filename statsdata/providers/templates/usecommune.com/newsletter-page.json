@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "usecommune.com/newsletter-page/metadata": {"title": "usecommune.com/newsletter-page - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Commune", "service_provider_id": "usecommune.com", "service_id": "newsletter-page", "name": "Newsletter page on your own domain", "version": 1, "description": "Puts a creator's Commune newsletter page on a subdomain they own, such as newsletter.example.com: a TXT record that proves the hostname is theirs, a TXT record the certificate authority checks before issuing its HTTPS certificate, and the CNAME that sends visitors to Commune. The two TXT values are the ones Cloudflare for SaaS issues for the hostname, so they are variables.", "variable_description": "%ownership%: the hostname ownership value Cloudflare for SaaS issues for this hostname (a UUID), written at _cf-custom-hostname; %acme%: the certificate validation value Cloudflare for SaaS issues for this hostname, written at _acme-challenge", "logo_url": "https://usecommune.com/logo/commune-mark.svg", "template_sha": "7750a6349b8b8a8cd6fa2f7b8daec1b19c59fcec", "created_at": "2026-12-21 14:34:20", "updated_at": "2026-12-21 14:34:20"}
 ], "footer": null},
@@ -112,6 +112,7 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 0, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 0, "change": 0},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 0, "change": 0},
-{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 12, "change": 12}
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 12, "change": 12},
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

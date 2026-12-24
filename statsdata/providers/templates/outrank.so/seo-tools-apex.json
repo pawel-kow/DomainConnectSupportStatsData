@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "outrank.so/seo-tools-apex/metadata": {"title": "outrank.so/seo-tools-apex - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Outrank", "service_provider_id": "outrank.so", "service_id": "seo-tools-apex", "name": "Outrank Tools on a root domain", "version": 1, "description": "Points a root domain to the free SEO tools Outrank hosts for the customer on Render. Render verifies the domain and issues its certificate once the A record resolves.", "variable_description": null, "logo_url": "https://www.outrank.so/icon.svg", "template_sha": "083d26b49b7fd12b8961e4308e7433d6bffb52ac", "created_at": "2026-12-20 11:49:07", "updated_at": "2026-12-20 11:49:07"}
 ], "footer": null},
@@ -110,6 +110,7 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 0, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 0, "change": 0},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 12, "change": 12},
-{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 12, "change": 0},
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

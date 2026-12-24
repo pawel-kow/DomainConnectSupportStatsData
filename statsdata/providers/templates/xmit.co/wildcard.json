@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "xmit.co/wildcard/metadata": {"title": "xmit.co/wildcard - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "xmit", "service_provider_id": "xmit.co", "service_id": "wildcard", "name": "xmit wildcard hosting", "version": 1, "description": "Point unmatched subdomains of the selected domain or subdomain to one xmit team. This changes only the wildcard CNAME and leaves the parent name unchanged.", "variable_description": "%wildcardTeam% is the numeric xmit publishing team ID.", "logo_url": "https://xmit.co/favicon.svg", "template_sha": "f73b1abc24832f8813617b688979b05dcc39caab", "created_at": "2026-12-21 14:35:24", "updated_at": "2026-12-21 14:35:24"}
 ], "footer": null},
@@ -110,6 +110,7 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 0, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 0, "change": 0},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 0, "change": 0},
-{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 12, "change": 12}
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 12, "change": 12},
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

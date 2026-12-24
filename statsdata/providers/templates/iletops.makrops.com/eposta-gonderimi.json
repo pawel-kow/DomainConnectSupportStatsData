@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "iletops.makrops.com/eposta-gonderimi/metadata": {"title": "iletops.makrops.com/eposta-gonderimi - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "İletops", "service_provider_id": "iletops.makrops.com", "service_id": "eposta-gonderimi", "name": "E-posta gönderimi", "version": 1, "description": "Publishes the DKIM, SPF and return-path records required to send email through Iletops. The dmarc group is applied only when the domain has no DMARC policy.", "variable_description": "selector: DKIM selector generated for the domain. dkim: base64-encoded DKIM public key.", "logo_url": "https://panel.iletops.makrops.com/marka/iletops-simge.svg", "template_sha": "66b1a4caa00a093c9aee6f4149a19d230f1a5fe9", "created_at": "2026-12-18 12:13:10", "updated_at": "2026-12-18 12:13:10"}
 ], "footer": null},
@@ -114,6 +114,7 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 12, "change": 1},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 13, "change": 1},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 13, "change": 0},
-{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 13, "change": 0},
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

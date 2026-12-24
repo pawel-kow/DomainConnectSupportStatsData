@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-23T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "elevay.app/link-host/metadata": {"title": "elevay.app/link-host - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Elevay", "service_provider_id": "elevay.app", "service_id": "link-host", "name": "Elevay tracking link domain", "version": 1, "description": "Adds link.<your domain> as a CNAME to Elevay so the unsubscribe, open and click links in the emails you send from this domain use your own domain instead of a shared one. Elevay issues the HTTPS certificate automatically. Your website and mailboxes are not changed.", "variable_description": null, "logo_url": "https://elevay.app/logo-Elevay.svg", "template_sha": "3c9188c617f637e30b3b672819885f80927a5cc9", "created_at": "2026-12-12 21:46:22", "updated_at": "2026-12-12 21:46:22"}
 ], "footer": null},
@@ -113,6 +113,7 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 15, "change": 0},
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 15, "change": 0},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 15, "change": 0},
-{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": null, "supporting_providers": 15, "change": 0}
+{"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 15, "change": 0},
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 15, "change": 0}
 ], "footer": null}
 }}
