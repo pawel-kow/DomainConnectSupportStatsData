@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "postal.so/bimi/metadata": {"title": "postal.so/bimi - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Postal", "service_provider_id": "postal.so", "service_id": "bimi", "name": "Postal inbox logo (BIMI)", "version": 1, "description": "Shows the brand logo next to the domain's emails in inboxes that support BIMI: publishes the BIMI record that points to the logo and, when there is one, to its mark certificate. Email delivery is not changed.", "variable_description": "logo: address of the SVG logo, without https://; certificate: address of the VMC or CMC mark certificate, without https:// (group certified only)", "logo_url": "https://postal.so/assets/domainconnect-logo.svg", "template_sha": "406c17dcd7745f5cc53da2cb2c2200ca61fac08b", "created_at": "2026-12-22 13:41:36", "updated_at": "2026-12-22 13:41:36"}
 ], "footer": null},
@@ -114,6 +114,7 @@
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 0, "change": 0},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 0, "change": 0},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 14, "change": 14},
-{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 14, "change": 0},
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

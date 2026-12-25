@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "neroa.ai/deploy/metadata": {"title": "neroa.ai/deploy - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Neroa", "service_provider_id": "neroa.ai", "service_id": "deploy", "name": "Neroa deployment and email", "version": 1, "description": "Points your domain at an app you deploy on Neroa, sets up Neroa transactional email for it, or both. The web group points the domain at the deployment's IPv6 address; the optional web4 group adds an IPv4 address where the deployment has one; the www group points www at the same app; the core group adds the DKIM and bounce CNAMEs for email Neroa signs and delivers; the optional dmarc group adds a monitoring DMARC record if you have none.", "variable_description": "ip6tail: the deployment's IPv6 address after Neroa's 2602:f334 prefix. ip4: the deployment's IPv4 address (web4 only). label: Neroa's random per-domain email delegation label (d followed by 16 hexadecimal characters).", "logo_url": "https://neroa.ai/neroa-logo.svg", "template_sha": "ec492b2f3e926b398b2c38ec97d333682a06291e", "created_at": "2026-12-21 14:35:01", "updated_at": "2026-12-21 14:35:01"}
 ], "footer": null},
@@ -117,6 +117,7 @@
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 0, "change": 0},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 10, "change": 10},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 12, "change": 2},
-{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 12, "change": 0},
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

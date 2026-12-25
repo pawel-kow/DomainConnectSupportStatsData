@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "cubehosting.com.br/site/metadata": {"title": "cubehosting.com.br/site - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Cube Hosting", "service_provider_id": "cubehosting.com.br", "service_id": "site", "name": "Site", "version": 1, "description": "Points a subdomain of the customer (such as www or app) to a website hosted on Cube Hosting: a CNAME to the Cube edge and a TXT record that proves ownership.", "variable_description": "%token%: the ownership token that Cube Hosting shows for this domain (32 hexadecimal characters).", "logo_url": "https://cubehosting.com.br/marca/logo.svg", "template_sha": "341f628811d6556c3eb6c134685774596bfb83e2", "created_at": "2026-12-21 14:36:17", "updated_at": "2026-12-21 14:36:17"}
 ], "footer": null},
@@ -112,6 +112,7 @@
 {"sweep_id": 91, "started_at": "2026-12-21 02:00:16", "completed_at": "2026-12-21 18:14:01", "supporting_providers": 0, "change": 0},
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 12, "change": 12},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 12, "change": 0},
-{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 12, "change": 0},
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

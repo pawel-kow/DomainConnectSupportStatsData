@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-24T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "red-bot.ai", "name": "Red-Bot", "first_added_at": "2026-12-21 19:10:11", "last_updated_at": "2026-12-21 19:10:11"}
 ], "footer": null},
@@ -186,7 +186,9 @@
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "service_id": "website", "supporting_providers": 10},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "service_id": "email", "supporting_providers": 12},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "service_id": "website", "supporting_providers": 12},
-{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "service_id": "email", "supporting_providers": 12},
-{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": null, "service_id": "website", "supporting_providers": 12}
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "service_id": "email", "supporting_providers": 12},
+{"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "service_id": "website", "supporting_providers": 12},
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "service_id": "email", "supporting_providers": 12},
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "service_id": "website", "supporting_providers": 12}
 ], "footer": null}
 }}
