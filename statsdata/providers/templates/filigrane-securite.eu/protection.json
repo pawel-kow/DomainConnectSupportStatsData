@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-26T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "filigrane-securite.eu/protection/metadata": {"title": "filigrane-securite.eu/protection - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Filigrane", "service_provider_id": "filigrane-securite.eu", "service_id": "protection", "name": "Filigrane email protection (DMARC)", "version": 1, "description": "Points the domain's DMARC policy to Filigrane, which reads the DMARC reports and tightens the policy step by step until spoofed emails are rejected.", "variable_description": "jeton: identifier of the domain at Filigrane (lowercase letters and digits)", "logo_url": "https://filigrane-securite.eu/statique/site/logo-filigrane.svg", "template_sha": "a45588c0b5f5bc0455cceec859d16d27f88f96cf", "created_at": "2026-12-23 13:22:01", "updated_at": "2026-12-23 13:22:01"}
 ], "footer": null},
@@ -114,6 +114,7 @@
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 0, "change": 0},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 0, "change": 0},
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 14, "change": 14},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "supporting_providers": 14, "change": 0},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

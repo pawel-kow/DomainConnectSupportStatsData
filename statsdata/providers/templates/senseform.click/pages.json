@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-26T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "senseform.click/pages/metadata": {"title": "senseform.click/pages - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "SenseForm staging", "service_provider_id": "senseform.click", "service_id": "pages", "name": "Answer pages", "version": 1, "description": "SenseForm's staging environment, for its own team's tests (production has its own template). Points a subdomain of the customer's domain (answers.example.com, its name chosen by the customer) at the pages SenseForm hosts for that customer. One CNAME on the host given at apply time.", "variable_description": "code: the customer's own code (letters and figures), the same in every request of that customer, so nobody else can serve pages there", "logo_url": "https://outbound-staging-web-567749208396.us-east4.run.app/icon.svg", "template_sha": "0293c63b5d0594e42500c910fb01b7fb8832a69d", "created_at": "2026-12-20 11:47:43", "updated_at": "2026-12-20 11:47:43"}
 ], "footer": null},
@@ -114,6 +114,7 @@
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 14, "change": 14},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 14, "change": 0},
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 14, "change": 0},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 14, "change": 0}
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "supporting_providers": 14, "change": 0},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}

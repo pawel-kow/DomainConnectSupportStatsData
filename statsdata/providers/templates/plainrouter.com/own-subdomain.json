@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-26T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "plainrouter.com/own-subdomain/metadata": {"title": "plainrouter.com/own-subdomain - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Plainrouter", "service_provider_id": "plainrouter.com", "service_id": "own-subdomain", "name": "Your own subdomain", "version": 1, "description": "Points a subdomain of your website to Plainrouter, so it can measure visits and sales from your own domain.", "variable_description": null, "logo_url": "https://plainrouter.com/brand/plainrouter-logo.svg", "template_sha": "034aaf4820ae39a83ff48f2fa1da4c2ee3f68f03", "created_at": "2026-12-24 13:30:43", "updated_at": "2026-12-24 13:30:43"}
 ], "footer": null},
@@ -112,6 +112,7 @@
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 0, "change": 0},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 0, "change": 0},
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 0, "change": 0},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 12}
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "supporting_providers": 12, "change": 12},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

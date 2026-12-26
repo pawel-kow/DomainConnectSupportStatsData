@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-26T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "sentientmail.com/tracking-domain-cloudfront/metadata": {"title": "sentientmail.com/tracking-domain-cloudfront - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "SentientMail", "service_provider_id": "sentientmail.com", "service_id": "tracking-domain-cloudfront", "name": "Branded link tracking domain (HTTPS)", "version": 1, "description": "Points a subdomain at SentientMail's CloudFront click-tracking distribution so links in your email use your own domain over HTTPS, and publishes the ownership record that proves the subdomain is yours.", "variable_description": "%cfdistribution%: CloudFront distribution id (the label before .cloudfront.net). Apply with host set to the tracking subdomain (e.g. host=click). %verifytoken%: the domain's SentientMail ownership token, published at _sentientmail-verify under the tracking subdomain.", "logo_url": "https://app.sentientmail.com/icon-512.png", "template_sha": "3d7c637c725638a77fb6522ccc96abf187cd1a6e", "created_at": "2026-12-21 18:59:02", "updated_at": "2026-12-21 18:59:02"}
 ], "footer": null},
@@ -113,6 +113,7 @@
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 11, "change": 11},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 12, "change": 1},
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 12, "change": 0},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "supporting_providers": 12, "change": 0},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

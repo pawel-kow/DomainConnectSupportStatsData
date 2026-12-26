@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-26T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "onaldus.com/store/metadata": {"title": "onaldus.com/store - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Aldus", "service_provider_id": "onaldus.com", "service_id": "store", "name": "Aldus Store", "version": 1, "description": "Connect a subdomain to your Aldus store and verify ownership.", "variable_description": "Aldus issues a unique 32-character hexadecimal token for this store address.", "logo_url": "https://askaldus.com/site/brand/aldus-leaf-bold-ink.svg", "template_sha": "533057c98fb055de86022cf36f850456e0fd0fab", "created_at": "2026-12-18 12:13:24", "updated_at": "2026-12-18 12:13:27"}
 ], "footer": null},
@@ -114,6 +114,7 @@
 {"sweep_id": 92, "started_at": "2026-12-22 02:00:15", "completed_at": "2026-12-22 09:07:24", "supporting_providers": 13, "change": 0},
 {"sweep_id": 93, "started_at": "2026-12-23 02:00:12", "completed_at": "2026-12-23 08:54:28", "supporting_providers": 13, "change": 0},
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 13, "change": 0},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "supporting_providers": 13, "change": 0}
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "supporting_providers": 13, "change": 0},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}

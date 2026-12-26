@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-25T06:00:08Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-26T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "settlewatch.com", "name": "Settle Watch", "first_added_at": "2026-12-22 13:42:44", "last_updated_at": "2026-12-22 13:42:44"}
 ], "footer": null},
@@ -278,8 +278,11 @@
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "service_id": "payoutproof", "supporting_providers": 14},
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "service_id": "payoutproof-network", "supporting_providers": 14},
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "service_id": "payoutproof-signed", "supporting_providers": 14},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "service_id": "payoutproof", "supporting_providers": 14},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "service_id": "payoutproof-network", "supporting_providers": 14},
-{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": null, "service_id": "payoutproof-signed", "supporting_providers": 14}
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "service_id": "payoutproof", "supporting_providers": 14},
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "service_id": "payoutproof-network", "supporting_providers": 14},
+{"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "service_id": "payoutproof-signed", "supporting_providers": 14},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "service_id": "payoutproof", "supporting_providers": 14},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "service_id": "payoutproof-network", "supporting_providers": 14},
+{"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": null, "service_id": "payoutproof-signed", "supporting_providers": 14}
 ], "footer": null}
 }}
