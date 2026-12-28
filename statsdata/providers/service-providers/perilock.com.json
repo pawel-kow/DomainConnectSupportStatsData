@@ -1,15 +1,15 @@
-{"generated_at": "2026-12-27T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-28T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "perilock.com", "name": "PeriLock", "first_added_at": "2026-12-06 15:25:00", "last_updated_at": "2026-12-26 12:39:44"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 4, "supported_templates": 4, "supporting_dns_providers": 3, "reach_domains": 40154076, "reach_pct": 20.788178834885613}
+{"templates": 4, "supported_templates": 4, "supporting_dns_providers": 8, "reach_domains": 40154246, "reach_pct": 20.788266845637047}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
-{"name": "Reports of failed encrypted delivery (TLS-RPT)", "service_id": "tlsrpt", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 3, "reach_domains": 40154076, "reach_pct": 20.788178834885613},
-{"name": "Fake-email protection (DMARC)", "service_id": "dmarc", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 1, "reach_domains": 392, "reach_pct": 0.00020294243860262556},
-{"name": "Fake-email protection (DMARC) with reports", "service_id": "dmarcreports", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 1, "reach_domains": 392, "reach_pct": 0.00020294243860262556},
-{"name": "Approved senders list (SPF)", "service_id": "spf", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 1, "reach_domains": 392, "reach_pct": 0.00020294243860262556}
+{"name": "Reports of failed encrypted delivery (TLS-RPT)", "service_id": "tlsrpt", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 8, "reach_domains": 40154246, "reach_pct": 20.788266845637047},
+{"name": "Fake-email protection (DMARC)", "service_id": "dmarc", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 6, "reach_domains": 562, "reach_pct": 0.00029095319003743765},
+{"name": "Fake-email protection (DMARC) with reports", "service_id": "dmarcreports", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 6, "reach_domains": 562, "reach_pct": 0.00029095319003743765},
+{"name": "Approved senders list (SPF)", "service_id": "spf", "version": 1, "added_at": "2026-12-06 15:25:00", "updated_at": "2026-12-26 12:39:44", "supporting_providers": 6, "reach_domains": 562, "reach_pct": 0.00029095319003743765}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "dmarc", "supporting_providers": 0},
@@ -352,9 +352,9 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "service_id": "dmarcreports", "supporting_providers": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "service_id": "spf", "supporting_providers": 0},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "service_id": "tlsrpt", "supporting_providers": 0},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "dmarc", "supporting_providers": 1},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "dmarcreports", "supporting_providers": 1},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "spf", "supporting_providers": 1},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "tlsrpt", "supporting_providers": 3}
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "dmarc", "supporting_providers": 6},
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "dmarcreports", "supporting_providers": 6},
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "spf", "supporting_providers": 6},
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "tlsrpt", "supporting_providers": 8}
 ], "footer": null}
 }}

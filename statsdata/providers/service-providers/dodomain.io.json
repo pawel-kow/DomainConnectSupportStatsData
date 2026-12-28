@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-27T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-28T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "dodomain.io", "name": "DoDomain", "first_added_at": "2026-07-24 12:10:18", "last_updated_at": "2026-12-14 18:42:30"}
 ], "footer": null},
@@ -318,6 +318,7 @@
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "domain-verification-v2", "supporting_providers": 15},
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "email-authentication", "supporting_providers": 18},
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "email-sending", "supporting_providers": 14},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "site-verification", "supporting_providers": 15}
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "site-verification", "supporting_providers": 15},
+{"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": null, "service_id": "site-verification", "supporting_providers": 15}
 ], "footer": null}
 }}

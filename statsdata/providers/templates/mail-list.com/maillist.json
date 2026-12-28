@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-27T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-28T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "mail-list.com/maillist/metadata": {"title": "mail-list.com/maillist - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "mail-list.com", "service_provider_id": "mail-list.com", "service_id": "maillist", "name": "Mail List", "version": 1, "description": "Enables a domain's mail settings to work with the mail-list.com service", "variable_description": "", "logo_url": "https://domainconnect.org/wp-content/uploads/2017/05/mail-list.com_-300x190.png", "template_sha": "48c6806bedbbff4c132c40a54da3d78c07961c34", "created_at": "2017-05-08 17:33:24", "updated_at": "2019-07-22 11:02:40"}
 ], "footer": null},
@@ -30,6 +30,7 @@
 {"name": "Plesk", "dns_provider_id": 1765, "provider_id": "plesk.com", "api_host": "pmws11.heropm.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 01:45:42", "domains": 114, "reach_pct": 5.901897449157988e-05},
 {"name": "Plesk", "dns_provider_id": 768, "provider_id": "plesk.com", "api_host": "ded2.apexims.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-20 23:26:56", "domains": 111, "reach_pct": 5.746584358390672e-05},
 {"name": "Plesk", "dns_provider_id": 809, "provider_id": "plesk.com", "api_host": "dns4.sysop4.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-20 23:28:37", "domains": 111, "reach_pct": 5.746584358390672e-05},
+{"name": "Plesk", "dns_provider_id": 1615, "provider_id": "plesk.com", "api_host": "panel.lamecha.es", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 01:16:39", "domains": 109, "reach_pct": 5.643042297879128e-05},
 {"name": "Plesk", "dns_provider_id": 4164, "provider_id": "plesk.com", "api_host": "wsspl101.websitesource.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-11-18 01:55:23", "domains": 109, "reach_pct": 5.643042297879128e-05},
 {"name": "Plesk", "dns_provider_id": 134, "provider_id": "plesk.com", "api_host": "linux2.spd.net.tr", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-20 21:08:45", "domains": 104, "reach_pct": 5.3841871466002695e-05},
 {"name": "Plesk", "dns_provider_id": 1599, "provider_id": "plesk.com", "api_host": "panel.nov01.net", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 01:16:12", "domains": 99, "reach_pct": 5.12533199532141e-05},
@@ -418,9 +419,9 @@
 {"name": "Plesk", "dns_provider_id": 2879, "provider_id": "plesk.com", "api_host": "mail.aynens.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 04:11:09", "domains": 0, "reach_pct": 0.0},
 {"name": "Plesk", "dns_provider_id": 2884, "provider_id": "plesk.com", "api_host": "lns1.xsinfosol.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 04:12:48", "domains": 0, "reach_pct": 0.0},
 {"name": "Plesk", "dns_provider_id": 2944, "provider_id": "plesk.com", "api_host": "pmmservers.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 04:28:29", "domains": 0, "reach_pct": 0.0}
-], "footer": {"name": "TOTAL", "dns_provider_id": null, "provider_id": null, "api_host": null, "served_version": null, "response_kind": null, "template_match": null, "since": null, "domains": 398739, "reach_pct": 0.20643128833156202}},
+], "footer": {"name": "TOTAL", "dns_provider_id": null, "provider_id": null, "api_host": null, "served_version": null, "response_kind": null, "template_match": null, "since": null, "domains": 398848, "reach_pct": 0.2064877187545408}},
 "mail-list.com/maillist/served": {"title": "mail-list.com/maillist - Served templates (current state)", "columns": [{"key": "supporters", "header": "Supporting DNS providers"}, {"key": "with_version_count", "header": "Serving a version"}, {"key": "current_version_count", "header": "Serving the repository version"}, {"key": "full_template_count", "header": "Serving the full template"}, {"key": "morphed_count", "header": "Morphed"}, {"key": "outdated_count", "header": "Outdated"}], "rows": [
-{"supporters": 410, "with_version_count": 6, "current_version_count": 6, "full_template_count": 2, "morphed_count": 0, "outdated_count": 0}
+{"supporters": 411, "with_version_count": 6, "current_version_count": 6, "full_template_count": 2, "morphed_count": 0, "outdated_count": 0}
 ], "footer": null},
 "mail-list.com/maillist/history": {"title": "mail-list.com/maillist - Support history", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "change", "header": "CHANGE"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "supporting_providers": 260, "change": 260},
@@ -441,6 +442,6 @@
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 412, "change": -1},
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": "2026-12-14 11:20:10", "supporting_providers": 414, "change": 2},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 410, "change": -4},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "supporting_providers": 410, "change": 0}
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "supporting_providers": 411, "change": 1}
 ], "footer": null}
 }}

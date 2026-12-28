@@ -1,14 +1,14 @@
-{"generated_at": "2026-12-27T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-28T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "pblin.net", "name": "Public Internet", "first_added_at": "2021-07-31 12:28:52", "last_updated_at": "2021-08-03 09:35:02"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 4, "supported_templates": 4, "supporting_dns_providers": 414, "reach_domains": 40562557, "reach_pct": 20.999653656984695}
+{"templates": 4, "supported_templates": 4, "supporting_dns_providers": 414, "reach_domains": 40562607, "reach_pct": 20.99967954249982}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
-{"name": "Public Internet Website Hosting", "service_id": "website-arecord", "version": 1, "added_at": "2021-07-31 15:29:48", "updated_at": "2021-08-03 09:35:02", "supporting_providers": 413, "reach_domains": 40562498, "reach_pct": 20.99962311207684},
-{"name": "Public Internet Email Hosting", "service_id": "email", "version": 1, "added_at": "2021-07-31 12:28:52", "updated_at": "2021-08-02 11:48:26", "supporting_providers": 413, "reach_domains": 40562372, "reach_pct": 20.999557880578717},
-{"name": "Public Internet Website Hosting", "service_id": "website-cname", "version": 1, "added_at": "2021-07-31 15:29:48", "updated_at": "2021-08-02 11:48:26", "supporting_providers": 412, "reach_domains": 40553335, "reach_pct": 20.994879332574502},
+{"name": "Public Internet Website Hosting", "service_id": "website-arecord", "version": 1, "added_at": "2021-07-31 15:29:48", "updated_at": "2021-08-03 09:35:02", "supporting_providers": 414, "reach_domains": 40562607, "reach_pct": 20.99967954249982},
+{"name": "Public Internet Email Hosting", "service_id": "email", "version": 1, "added_at": "2021-07-31 12:28:52", "updated_at": "2021-08-02 11:48:26", "supporting_providers": 413, "reach_domains": 40562422, "reach_pct": 20.999583766093846},
+{"name": "Public Internet Website Hosting", "service_id": "website-cname", "version": 1, "added_at": "2021-07-31 15:29:48", "updated_at": "2021-08-02 11:48:26", "supporting_providers": 413, "reach_domains": 40553444, "reach_pct": 20.994935762997482},
 {"name": "Public Internet Website Hosting", "service_id": "website-apexcname", "version": 1, "added_at": "2021-07-31 15:29:48", "updated_at": "2021-08-02 11:48:26", "supporting_providers": 13, "reach_domains": 384560, "reach_pct": 0.19909067395159613}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
@@ -86,7 +86,7 @@
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "service_id": "website-cname", "supporting_providers": 412},
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "email", "supporting_providers": 413},
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "website-apexcname", "supporting_providers": 13},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "website-arecord", "supporting_providers": 413},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "website-cname", "supporting_providers": 412}
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "website-arecord", "supporting_providers": 414},
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "service_id": "website-cname", "supporting_providers": 413}
 ], "footer": null}
 }}

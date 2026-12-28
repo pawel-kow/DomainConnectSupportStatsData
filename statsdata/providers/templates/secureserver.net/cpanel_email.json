@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-27T06:00:09Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-28T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "secureserver.net/cpanel_email/metadata": {"title": "secureserver.net/cpanel_email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "SecureServer", "service_provider_id": "secureserver.net", "service_id": "cpanel_email", "name": "cPanel E-mail", "version": 1, "description": "Enables a domain to work with cPanel e-mail", "variable_description": "v1 is the IP address of the server.", "logo_url": "https://domainconnect.org/wp-content/uploads/2016/06/godaddy-logo-300x79.png", "template_sha": "b23843567f0ec53ea930a1b57e1fbad5880708a5", "created_at": "2020-03-04 22:55:27", "updated_at": "2020-03-06 21:37:54"}
 ], "footer": null},
@@ -38,6 +38,7 @@
 {"name": "Plesk", "dns_provider_id": 1765, "provider_id": "plesk.com", "api_host": "pmws11.heropm.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 01:51:45", "domains": 114, "reach_pct": 5.901897449157988e-05},
 {"name": "Plesk", "dns_provider_id": 768, "provider_id": "plesk.com", "api_host": "ded2.apexims.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-20 23:31:34", "domains": 111, "reach_pct": 5.746584358390672e-05},
 {"name": "Plesk", "dns_provider_id": 809, "provider_id": "plesk.com", "api_host": "dns4.sysop4.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-20 23:34:28", "domains": 111, "reach_pct": 5.746584358390672e-05},
+{"name": "Plesk", "dns_provider_id": 1615, "provider_id": "plesk.com", "api_host": "panel.lamecha.es", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 01:21:50", "domains": 109, "reach_pct": 5.643042297879128e-05},
 {"name": "Plesk", "dns_provider_id": 4164, "provider_id": "plesk.com", "api_host": "wsspl101.websitesource.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-11-18 02:08:12", "domains": 109, "reach_pct": 5.643042297879128e-05},
 {"name": "Plesk", "dns_provider_id": 134, "provider_id": "plesk.com", "api_host": "linux2.spd.net.tr", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-20 21:20:43", "domains": 104, "reach_pct": 5.3841871466002695e-05},
 {"name": "Plesk", "dns_provider_id": 1599, "provider_id": "plesk.com", "api_host": "panel.nov01.net", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 01:22:24", "domains": 99, "reach_pct": 5.12533199532141e-05},
@@ -426,9 +427,9 @@
 {"name": "Plesk", "dns_provider_id": 2879, "provider_id": "plesk.com", "api_host": "mail.aynens.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 04:17:56", "domains": 0, "reach_pct": 0.0},
 {"name": "Plesk", "dns_provider_id": 2884, "provider_id": "plesk.com", "api_host": "lns1.xsinfosol.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 04:19:02", "domains": 0, "reach_pct": 0.0},
 {"name": "Plesk", "dns_provider_id": 2944, "provider_id": "plesk.com", "api_host": "pmmservers.com", "served_version": null, "response_kind": "empty", "template_match": null, "since": "2026-09-21 04:34:51", "domains": 0, "reach_pct": 0.0}
-], "footer": {"name": "TOTAL", "dns_provider_id": null, "provider_id": null, "api_host": null, "served_version": null, "response_kind": null, "template_match": null, "since": null, "domains": 519034, "reach_pct": 0.26870924917774275}},
+], "footer": {"name": "TOTAL", "dns_provider_id": null, "provider_id": null, "api_host": null, "served_version": null, "response_kind": null, "template_match": null, "since": null, "domains": 519143, "reach_pct": 0.2687656796007215}},
 "secureserver.net/cpanel_email/served": {"title": "secureserver.net/cpanel_email - Served templates (current state)", "columns": [{"key": "supporters", "header": "Supporting DNS providers"}, {"key": "with_version_count", "header": "Serving a version"}, {"key": "current_version_count", "header": "Serving the repository version"}, {"key": "full_template_count", "header": "Serving the full template"}, {"key": "morphed_count", "header": "Morphed"}, {"key": "outdated_count", "header": "Outdated"}], "rows": [
-{"supporters": 411, "with_version_count": 6, "current_version_count": 6, "full_template_count": 1, "morphed_count": 0, "outdated_count": 0}
+{"supporters": 412, "with_version_count": 6, "current_version_count": 6, "full_template_count": 1, "morphed_count": 0, "outdated_count": 0}
 ], "footer": null},
 "secureserver.net/cpanel_email/history": {"title": "secureserver.net/cpanel_email - Support history", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "change", "header": "CHANGE"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "supporting_providers": 259, "change": 259},
@@ -449,6 +450,6 @@
 {"sweep_id": 76, "started_at": "2026-12-06 02:00:13", "completed_at": "2026-12-07 11:25:10", "supporting_providers": 413, "change": -2},
 {"sweep_id": 83, "started_at": "2026-12-13 02:00:13", "completed_at": "2026-12-14 11:20:10", "supporting_providers": 414, "change": 1},
 {"sweep_id": 90, "started_at": "2026-12-20 02:00:16", "completed_at": "2026-12-21 16:09:35", "supporting_providers": 411, "change": -3},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "supporting_providers": 411, "change": 0}
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "supporting_providers": 412, "change": 1}
 ], "footer": null}
 }}
