@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-28T06:00:07Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-29T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "collisioncenter.ai/website/metadata": {"title": "collisioncenter.ai/website - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Collision Center", "service_provider_id": "collisioncenter.ai", "service_id": "website", "name": "Website", "version": 1, "description": "Points a repair shop's domain at its website on Collision Center (www and the bare domain), its certificate checks, and the same preparation as the ready template. MX and SPF records are never part of it.", "variable_description": "%site%: the name of the shop's website with us, a single DNS label, never given to another shop; %ccid%: our own id for this shop on this domain, 12 lowercase letters and digits, never used again for another; %google%: Google Search Console's verification token for the domain; %openai%: OpenAI's domain verification token; %apple%: Apple's domain verification token; %check%: a one-time value, 32 hex characters, that shows the sign-in worked", "logo_url": "https://app.collisioncenter.ai/icon.svg", "template_sha": "7dc71177ca952101e13b9f2fb0bed769681ae1d6", "created_at": "2026-12-25 13:20:30", "updated_at": "2026-12-25 13:20:30"}
 ], "footer": null},
@@ -127,7 +127,8 @@
 {"sweep_id": 94, "started_at": "2026-12-24 02:00:14", "completed_at": "2026-12-24 08:59:58", "supporting_providers": 0, "change": 0},
 {"sweep_id": 95, "started_at": "2026-12-25 02:00:15", "completed_at": "2026-12-25 09:12:00", "supporting_providers": 0, "change": 0},
 {"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": "2026-12-26 09:18:03", "supporting_providers": 12, "change": 12},
-{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": null, "supporting_providers": 12, "change": 0},
-{"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": null, "supporting_providers": 13, "change": 1}
+{"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": "2026-12-28 14:21:19", "supporting_providers": 12, "change": 0},
+{"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": "2026-12-28 15:52:24", "supporting_providers": 13, "change": 1},
+{"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": null, "supporting_providers": 13, "change": 0}
 ], "footer": null}
 }}
