@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-30T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-31T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "torch.space/site-www/metadata": {"title": "torch.space/site-www - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Torch", "service_provider_id": "torch.space", "service_id": "site-www", "name": "Your Torch site, with and without www", "version": 1, "description": "Points www at your site on Torch and forwards the bare domain to it. Torch sends people here only when the bare domain shows nothing. Its email doesn't change.", "variable_description": "site: the 16 letters and digits Torch gave this site, the same for its life", "logo_url": "https://torch.space/favicon.svg", "template_sha": "fb771b76c7e2a4a63c7bffe8b3b017b6a47ca775", "created_at": "2026-12-25 13:18:35", "updated_at": "2026-12-25 13:18:35"}
 ], "footer": null},
@@ -116,7 +116,8 @@
 {"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": "2026-12-26 09:18:03", "supporting_providers": 0, "change": 0},
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": "2026-12-28 14:21:19", "supporting_providers": 6, "change": 6},
 {"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": "2026-12-28 15:52:24", "supporting_providers": 11, "change": 5},
-{"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": null, "supporting_providers": 11, "change": 0},
-{"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": null, "supporting_providers": 11, "change": 0}
+{"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 11, "change": 0},
+{"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 11, "change": 0},
+{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": null, "supporting_providers": 11, "change": 0}
 ], "footer": null}
 }}

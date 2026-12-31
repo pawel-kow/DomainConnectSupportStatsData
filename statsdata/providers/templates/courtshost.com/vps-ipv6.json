@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-30T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-31T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "courtshost.com/vps-ipv6/metadata": {"title": "courtshost.com/vps-ipv6 - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Courts", "service_provider_id": "courtshost.com", "service_id": "vps-ipv6", "name": "VPS Installer IPv6 domain", "version": 1, "description": "Adds one AAAA record pointing the chosen host at the IPv6 address allocated to the user's VPS by the VPS Installer bot, so Nginx on that VPS can proxy the domain to the allocated Pterodactyl port. The IPv6 address is unique per VPS and passed as the ipv6 variable; the host is the apply URL host parameter (omitted at the apex).", "variable_description": "%ipv6%: global IPv6 address allocated from the user's own VPS IPv6 prefix by the VPS Installer bot (e.g. 2a02:1234:5678:9abc::a1b2). It is the address Nginx listens on for this domain.", "logo_url": "https://data.courtshost.com/logo.svg", "template_sha": "cb823c9bec2b666fd00bbe88ad54fb4a1273f238", "created_at": "2026-12-28 15:51:55", "updated_at": "2026-12-28 15:51:55"}
 ], "footer": null},
@@ -116,7 +116,8 @@
 {"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": "2026-12-26 09:18:03", "supporting_providers": 0, "change": 0},
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": "2026-12-28 14:21:19", "supporting_providers": 0, "change": 0},
 {"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": "2026-12-28 15:52:24", "supporting_providers": 0, "change": 0},
-{"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": null, "supporting_providers": 11, "change": 11},
-{"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": null, "supporting_providers": 12, "change": 1}
+{"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 11, "change": 11},
+{"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 12, "change": 1},
+{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-30T06:00:04Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2026-12-31T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "bukkii.ai/booking-subdomain/metadata": {"title": "bukkii.ai/booking-subdomain - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Bukkii", "service_provider_id": "bukkii.ai", "service_id": "booking-subdomain", "name": "Bukkii booking page", "version": 1, "description": "Points a subdomain (for example book.yoursalon.com) at your Bukkii online booking page.", "variable_description": null, "logo_url": "https://www.bukkii.ai/assets/bukkii-logo.svg", "template_sha": "20d5ef0a8834e3d081c6005320ee6a328cbd9ff8", "created_at": "2026-12-28 15:53:48", "updated_at": "2026-12-28 15:53:48"}
 ], "footer": null},
@@ -116,7 +116,8 @@
 {"sweep_id": 96, "started_at": "2026-12-26 02:00:13", "completed_at": "2026-12-26 09:18:03", "supporting_providers": 0, "change": 0},
 {"sweep_id": 97, "started_at": "2026-12-27 02:00:15", "completed_at": "2026-12-28 14:21:19", "supporting_providers": 0, "change": 0},
 {"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": "2026-12-28 15:52:24", "supporting_providers": 0, "change": 0},
-{"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 12},
-{"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 12, "change": 12},
+{"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 12, "change": 0},
+{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}
