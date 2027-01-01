@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-31T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "mailsprout.io/email/metadata": {"title": "mailsprout.io/email - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "MailSprout", "service_provider_id": "mailsprout.io", "service_id": "email", "name": "MailSprout Email", "version": 1, "description": "Sets up MailSprout email on a domain: proof of ownership, incoming mail (MX), permission to send (SPF) and the signing key (DKIM).", "variable_description": "%verify%: one-time token that proves ownership to MailSprout; %mailkey%: hex id of the ownership record the mail server checks; %mxlabel%: the customer's fixed label under mx1 and mx2.mailsprout.io", "logo_url": "https://mailsprout.io/domain-connect-logo.svg", "template_sha": "b7c42f68ea9fac467b4625fbf4ef3b29e6823c17", "created_at": "2026-12-29 14:44:10", "updated_at": "2026-12-29 14:44:10"}
 ], "footer": null},
@@ -123,6 +123,7 @@
 {"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": "2026-12-28 15:52:24", "supporting_providers": 0, "change": 0},
 {"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 0, "change": 0},
 {"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 11, "change": 11},
-{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": null, "supporting_providers": 12, "change": 1}
+{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "supporting_providers": 12, "change": 1},
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

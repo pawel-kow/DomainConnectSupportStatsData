@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-31T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "xmit.co/apex/metadata": {"title": "xmit.co/apex - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "xmit", "service_provider_id": "xmit.co", "service_id": "apex", "name": "xmit apex hosting", "version": 1, "description": "Connect the root domain and www to a site hosted on xmit and verify the publishing team. Requires a DNS provider that converts the root CNAME to an alias and accepts a request without a host.", "variable_description": "%team% is the numeric xmit publishing team ID.", "logo_url": "https://xmit.co/favicon.svg", "template_sha": "a9586babb998de55ab1598e9ed57fea6154bdd27", "created_at": "2026-12-21 14:35:30", "updated_at": "2026-12-21 14:35:30"}
 ], "footer": null},
@@ -124,6 +124,7 @@
 {"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": "2026-12-28 15:52:24", "supporting_providers": 16, "change": 2},
 {"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 16, "change": 0},
 {"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 16, "change": 0},
-{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": null, "supporting_providers": 16, "change": 0}
+{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "supporting_providers": 16, "change": 0},
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "supporting_providers": 16, "change": 0}
 ], "footer": null}
 }}

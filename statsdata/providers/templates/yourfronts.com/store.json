@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-31T06:00:05Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "yourfronts.com/store/metadata": {"title": "yourfronts.com/store - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "YourFronts", "service_provider_id": "yourfronts.com", "service_id": "store", "name": "YourFronts store", "version": 1, "description": "Points a root domain and its www at an online store made with YourFronts: the root at our hosting's IPv4 address, www at cname.yourfronts.store, and our hosting's ownership TXT only when it asks for one.", "variable_description": "ip: the IPv4 address our hosting (Vercel) gives for root domains, read from its API for each request. verify / verifywww: the part after vc-domain-verify= of the ownership value Vercel asks for, only when it asks (root / www).", "logo_url": "https://yourfronts.com/brand/domain-connect.svg", "template_sha": "b42c0b0d3534cf94ffa7a46bc0c362c4cf31ab15", "created_at": "2026-12-26 12:38:33", "updated_at": "2026-12-26 12:38:33"}
 ], "footer": null},
@@ -123,6 +123,7 @@
 {"sweep_id": 98, "started_at": "2026-12-28 02:00:16", "completed_at": "2026-12-28 15:52:24", "supporting_providers": 0, "change": 0},
 {"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 0, "change": 0},
 {"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 13, "change": 13},
-{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": null, "supporting_providers": 14, "change": 1}
+{"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "supporting_providers": 14, "change": 1},
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "supporting_providers": 14, "change": 0}
 ], "footer": null}
 }}
