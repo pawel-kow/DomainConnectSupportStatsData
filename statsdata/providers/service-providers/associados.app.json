@@ -1,14 +1,14 @@
-{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-02T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "associados.app", "name": "Associados.app", "first_added_at": "2026-12-31 14:02:30", "last_updated_at": "2026-12-31 14:02:30"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
-{"templates": 3, "supported_templates": 3, "supporting_dns_providers": 7, "reach_domains": 40153854, "reach_pct": 20.788063903198445}
+{"templates": 3, "supported_templates": 3, "supporting_dns_providers": 15, "reach_domains": 65737844, "reach_pct": 34.03315910673208}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
-{"name": "Email", "service_id": "email", "version": 1, "added_at": "2026-12-31 14:02:30", "updated_at": "2026-12-31 14:02:30", "supporting_providers": 3, "reach_domains": 38442906, "reach_pct": 19.90228849645792},
-{"name": "Public page", "service_id": "public-page", "version": 1, "added_at": "2026-12-31 14:02:30", "updated_at": "2026-12-31 14:02:30", "supporting_providers": 4, "reach_domains": 1710905, "reach_pct": 0.8857531451975129},
-{"name": "Domain verification", "service_id": "domain-verification", "version": 1, "added_at": "2026-12-31 14:02:30", "updated_at": "2026-12-31 14:02:30", "supporting_providers": 2, "reach_domains": 68, "reach_pct": 3.520430057392484e-05}
+{"name": "Public page", "service_id": "public-page", "version": 1, "added_at": "2026-12-31 14:02:30", "updated_at": "2026-12-31 14:02:30", "supporting_providers": 15, "reach_domains": 65737844, "reach_pct": 34.03315910673208},
+{"name": "Email", "service_id": "email", "version": 1, "added_at": "2026-12-31 14:02:30", "updated_at": "2026-12-31 14:02:30", "supporting_providers": 13, "reach_domains": 40240769, "reach_pct": 20.83306069414525},
+{"name": "Domain verification", "service_id": "domain-verification", "version": 1, "added_at": "2026-12-31 14:02:30", "updated_at": "2026-12-31 14:02:30", "supporting_providers": 12, "reach_domains": 87477, "reach_pct": 0.04528774413684152}
 ], "footer": null},
 "support_history": {"title": "Supporting DNS providers per template and support sweep", "columns": [{"key": "sweep_id", "header": "SWEEP"}, {"key": "started_at", "header": "STARTED"}, {"key": "completed_at", "header": "COMPLETED"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "supporting_providers", "header": "SUPPORTING"}], "rows": [
 {"sweep_id": 2, "started_at": "2026-09-20 21:54:06", "completed_at": null, "service_id": "domain-verification", "supporting_providers": 0},
@@ -299,8 +299,11 @@
 {"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "service_id": "domain-verification", "supporting_providers": 0},
 {"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "service_id": "email", "supporting_providers": 0},
 {"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "service_id": "public-page", "supporting_providers": 0},
-{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "service_id": "domain-verification", "supporting_providers": 2},
-{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "service_id": "email", "supporting_providers": 3},
-{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "service_id": "public-page", "supporting_providers": 4}
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": "2027-01-01 11:26:01", "service_id": "domain-verification", "supporting_providers": 11},
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": "2027-01-01 11:26:01", "service_id": "email", "supporting_providers": 13},
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": "2027-01-01 11:26:01", "service_id": "public-page", "supporting_providers": 13},
+{"sweep_id": 103, "started_at": "2027-01-02 02:00:21", "completed_at": null, "service_id": "domain-verification", "supporting_providers": 12},
+{"sweep_id": 103, "started_at": "2027-01-02 02:00:21", "completed_at": null, "service_id": "email", "supporting_providers": 13},
+{"sweep_id": 103, "started_at": "2027-01-02 02:00:21", "completed_at": null, "service_id": "public-page", "supporting_providers": 15}
 ], "footer": null}
 }}

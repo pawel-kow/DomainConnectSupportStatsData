@@ -1,4 +1,4 @@
-{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-02T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "useinline.app/waiting-room/metadata": {"title": "useinline.app/waiting-room - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "Inline", "service_provider_id": "useinline.app", "service_id": "waiting-room", "name": "Inline waiting room", "version": 1, "description": "Sends visitors of one address, such as www.example.com, through an Inline waiting room. The group 'prove' shows who owns the address and allows a certificate, without changing where it points. The group 'switch' then points it at Inline.", "variable_description": "room: the ID of the waiting room. ownership: a code that shows Inline's network that the address may be served. target: the name of the waiting room's address at Inline.", "logo_url": "https://useinline.app/favicon.svg", "template_sha": "152416a528801dc33309959605f571bb261e74bb", "created_at": "2026-12-26 12:39:14", "updated_at": "2026-12-26 12:39:14"}
 ], "footer": null},
@@ -126,6 +126,7 @@
 {"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 0, "change": 0},
 {"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 15, "change": 15},
 {"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "supporting_providers": 16, "change": 1},
-{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "supporting_providers": 16, "change": 0}
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": "2027-01-01 11:26:01", "supporting_providers": 16, "change": 0},
+{"sweep_id": 103, "started_at": "2027-01-02 02:00:21", "completed_at": null, "supporting_providers": 16, "change": 0}
 ], "footer": null}
 }}

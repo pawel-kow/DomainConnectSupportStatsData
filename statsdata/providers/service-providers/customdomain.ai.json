@@ -1,13 +1,13 @@
-{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-02T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
-{"service_provider_id": "customdomain.ai", "name": "Customdomain", "first_added_at": "2026-07-08 13:21:21", "last_updated_at": "2026-09-29 15:03:48"}
+{"service_provider_id": "customdomain.ai", "name": "Customdomain", "first_added_at": "2026-07-08 13:21:21", "last_updated_at": "2027-01-01 19:47:44"}
 ], "footer": null},
 "support": {"title": "Template support (current state)", "columns": [{"key": "templates", "header": "Templates"}, {"key": "supported_templates", "header": "Supported templates"}, {"key": "supporting_dns_providers", "header": "Supporting DNS providers"}, {"key": "reach_domains", "header": "Reach (domains)"}, {"key": "reach_pct", "header": "Reach %"}], "rows": [
 {"templates": 18, "supported_templates": 18, "supporting_dns_providers": 18, "reach_domains": 41129379, "reach_pct": 21.293103246101065}
 ], "footer": null},
 "templates": {"title": "Templates (current state)", "columns": [{"key": "name", "header": "TEMPLATE"}, {"key": "service_id", "header": "SERVICE ID"}, {"key": "version", "header": "VERSION"}, {"key": "added_at", "header": "ADDED"}, {"key": "updated_at", "header": "UPDATED"}, {"key": "supporting_providers", "header": "SUPPORTING"}, {"key": "reach_domains", "header": "REACH"}, {"key": "reach_pct", "header": "REACH %"}], "rows": [
 {"name": "Verify domain ownership", "service_id": "verify", "version": 2, "added_at": "2026-07-08 22:45:59", "updated_at": "2026-09-29 15:03:48", "supporting_providers": 17, "reach_domains": 41129245, "reach_pct": 21.293033872920518},
-{"name": "Website", "service_id": "website", "version": 1, "added_at": "2026-07-08 13:21:21", "updated_at": "2026-07-08 13:21:21", "supporting_providers": 17, "reach_domains": 40538563, "reach_pct": 20.98723171598512},
+{"name": "Website", "service_id": "website", "version": 2, "added_at": "2026-07-08 13:21:21", "updated_at": "2027-01-01 19:47:44", "supporting_providers": 17, "reach_domains": 40538563, "reach_pct": 20.98723171598512},
 {"name": "Point apex (A record)", "service_id": "apex-a", "version": 2, "added_at": "2026-07-08 22:45:59", "updated_at": "2026-09-29 15:03:48", "supporting_providers": 16, "reach_domains": 40538429, "reach_pct": 20.98716234280458},
 {"name": "Point apex (IPv6)", "service_id": "apex-aaaa", "version": 2, "added_at": "2026-07-08 22:45:59", "updated_at": "2026-09-29 15:03:48", "supporting_providers": 16, "reach_domains": 40538429, "reach_pct": 20.98716234280458},
 {"name": "Point apex + www", "service_id": "apex-www", "version": 2, "added_at": "2026-07-08 22:45:59", "updated_at": "2026-09-29 15:03:48", "supporting_providers": 16, "reach_domains": 40538429, "reach_pct": 20.98716234280458},

@@ -1,4 +1,4 @@
-{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-02T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "studiosprout.ca/mail/metadata": {"title": "studiosprout.ca/mail - Template metadata", "columns": [{"key": "service_provider_name", "header": "Service provider"}, {"key": "service_provider_id", "header": "Service provider ID"}, {"key": "service_id", "header": "Service ID"}, {"key": "name", "header": "Template name"}, {"key": "version", "header": "Repository version"}, {"key": "description", "header": "Description"}, {"key": "variable_description", "header": "Variable description"}, {"key": "logo_url", "header": "Logo URL"}, {"key": "template_sha", "header": "Template SHA"}, {"key": "created_at", "header": "Added"}, {"key": "updated_at", "header": "Updated"}], "rows": [
 {"service_provider_name": "StudioSprout", "service_provider_id": "studiosprout.ca", "service_id": "mail", "name": "Business email", "version": 1, "description": "Receive this domain's email at StudioSprout's mail server (MX), allow Amazon SES to send for it (SPF merge), add a DMARC policy when there is none, and let Outlook, Apple Mail, Thunderbird and phones find the mail settings by themselves (autodiscover, autoconfig, SRV).", "variable_description": null, "logo_url": "https://studiosprout.ca/studiosprout-logo.png", "template_sha": "089f428435e44aa13d1123bda5fb91e2fbdd6994", "created_at": "2026-12-24 13:28:48", "updated_at": "2026-12-24 13:28:48"}
 ], "footer": null},
@@ -126,6 +126,7 @@
 {"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 12, "change": 0},
 {"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "supporting_providers": 12, "change": 0},
 {"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "supporting_providers": 12, "change": 0},
-{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "supporting_providers": 12, "change": 0}
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": "2027-01-01 11:26:01", "supporting_providers": 12, "change": 0},
+{"sweep_id": 103, "started_at": "2027-01-02 02:00:21", "completed_at": null, "supporting_providers": 12, "change": 0}
 ], "footer": null}
 }}

@@ -1,4 +1,4 @@
-{"generated_at": "2027-01-01T06:00:11Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
+{"generated_at": "2027-01-02T06:00:10Z", "notes": ["Domain share: import completed 2026-11-14 05:18 UTC (live), 193,158,219 domains scanned. Support columns are current state."], "tables": {
 "service_provider": {"title": "Service provider", "columns": [{"key": "service_provider_id", "header": "Service provider ID"}, {"key": "name", "header": "Name"}, {"key": "first_added_at", "header": "First added"}, {"key": "last_updated_at", "header": "Last updated"}], "rows": [
 {"service_provider_id": "pawpayments.com", "name": "PawPayments", "first_added_at": "2026-12-21 14:34:53", "last_updated_at": "2026-12-21 14:34:53"}
 ], "footer": null},
@@ -105,6 +105,7 @@
 {"sweep_id": 99, "started_at": "2026-12-29 02:00:14", "completed_at": "2026-12-30 13:39:20", "service_id": "domain-verification", "supporting_providers": 14},
 {"sweep_id": 100, "started_at": "2026-12-30 02:00:11", "completed_at": "2026-12-30 13:39:20", "service_id": "domain-verification", "supporting_providers": 14},
 {"sweep_id": 101, "started_at": "2026-12-31 02:00:14", "completed_at": "2026-12-31 09:25:08", "service_id": "domain-verification", "supporting_providers": 14},
-{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": null, "service_id": "domain-verification", "supporting_providers": 14}
+{"sweep_id": 102, "started_at": "2027-01-01 02:00:12", "completed_at": "2027-01-01 11:26:01", "service_id": "domain-verification", "supporting_providers": 14},
+{"sweep_id": 103, "started_at": "2027-01-02 02:00:21", "completed_at": null, "service_id": "domain-verification", "supporting_providers": 14}
 ], "footer": null}
 }}
